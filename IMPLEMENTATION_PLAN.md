@@ -1,7 +1,9 @@
 # TypeScript Foundation starter — implementation plan
 
-Status: local implementation and complete Node 26 qualification passed; released
-Foundation/FMS corrections, hosted onboarding and publication remain pending.
+Status: candidate published; complete local Node 26 qualification passed.
+The first hosted run found a cold-consumer installation defect; its correction
+requires fresh hosted verification. Released Foundation/FMS corrections and
+managed onboarding remain pending.
 Owner request: 11 December 2026.
 
 ## Scope
@@ -49,16 +51,16 @@ this bounded plan: 8/10. These are planning judgments, not measured reliability.
 Review the ownership design, actual source boundaries and final executed gates
 separately. Root owns publication, remote settings and cross-repository changes.
 The concrete [hosted setup matrix](BOOTSTRAP.md#hosted-setup-and-pending-authority)
-separates pending repository creation, Central inventory, first Docs admission,
+separates the created repository from pending Central inventory, first Docs admission,
 canonical caller pins, hosted results and remote enforcement. None is inherited
 from local preparation or from another consumer's registration.
 
 ## Repository and onboarding decision
 
 The owner created public repository `agent-teams-ai/typescript-foundation-template`,
-GitHub ID `1493257728`, with default branch `main`. The prepared source is being
-published as a candidate; hosted checks, template settings and enforcement are
-separate observations.
+GitHub ID `1493257728`, with default branch `main`. All 99 prepared source files
+were published at `73b794493c82bb0b79e4a31ee827d700f0d4abe5` as a candidate.
+Hosted checks, template settings and enforcement are separate observations.
 
 Select the existing managed generation-3 onboarding route for this organization
 consumer. Use a newly qualified exact published cohort, the real repository ID,
@@ -74,7 +76,7 @@ Foundation 4.3.2. Its failed state is retained separately, unchanged. This fresh
 consumer uses the reviewed Foundation source candidate for native scaffolding.
 Source qualification does not qualify the published 4.3.2 artifact: the completed
 template must adopt the released correction and pass a new public frozen-install
-lane before publication. No native journal recovery is bypassed.
+lane before it is fully qualified. No native journal recovery is bypassed.
 
 Record actual source/artifact identity and commands only after they execute.
 Queued, cancelled, skipped, missing or failed work is never PASS. Historical
@@ -126,4 +128,23 @@ success is presumed. The hosted setup matrix owns the separate real repository,
 GitHub template flag, registration, canonical callers and enforcement. Its
 [first Docs admission section](BOOTSTRAP.md#first-docs-admission) records the
 existing managed generation-3 route and the still-unimplemented portable-first
-alternative; an owner decision and new qualification remain pending.
+alternative. The existing managed route is selected; its new qualification
+remains pending.
+
+## Cold-runner correction
+
+The first [hosted run](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48892750837)
+failed in `test:rename` on both Node 24.22.3 and 26.12.1. Initial offline lock
+resolution lacked Foundation/FMS registry metadata. The preceding source gates,
+runtime tests, actual packed consumers and four negative boundaries passed.
+
+Use one shared native install helper for fresh renamed and packed consumers:
+online lock generation, an online frozen install, then an offline frozen replay.
+Lifecycle scripts stay disabled and strict engines/peers remain enabled. Compare
+the final lock bytes with the originally generated lock; never manufacture cache
+metadata. The template demonstrates the Universal SDK **Library** profile.
+
+The corrected complete `pnpm check` passed locally on Node 26.12.1 and pnpm
+11.28.10, including the uniquely renamed project
+`qualification-42c7c260-b78e-46d6-8a69-82212218dc37`. This local result does not
+replace a new run on clean hosted runners for both supported Node versions.

@@ -3,7 +3,7 @@ import { copyFile, mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { packPackages, packedPackage, readObject, type PackedPackage } from "./artifacts.ts";
-import { repositoryRoot, runNode, runPnpm } from "./command.ts";
+import { qualifyConsumerInstall, repositoryRoot, runNode, runPnpm } from "./command.ts";
 
 function dependencyNames(report: unknown): readonly string[] {
   const names = new Set<string>();
@@ -65,15 +65,7 @@ async function qualify(
       .map(([name, archive]) => `  ${JSON.stringify(name)}: ${JSON.stringify(archive)}`)
       .join("\n")}\n`,
   );
-  const install = [
-    "install",
-    "--offline",
-    "--ignore-scripts",
-    "--strict-peer-dependencies",
-    "--config.engine-strict=true",
-  ];
-  await runPnpm(install, root);
-  await runPnpm([...install, "--frozen-lockfile"], root);
+  await qualifyConsumerInstall(root);
   const report = await runPnpm(["list", "--prod", "--depth", "Infinity", "--json"], root);
   const parsed: unknown = JSON.parse(report.stdout);
   assert.deepEqual(

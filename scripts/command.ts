@@ -1,3 +1,6 @@
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { createProcessExecutor } from "node-or-bun";
 import { createNodeProcessAdapter } from "node-or-bun/node";
 import { fileURLToPath } from "node:url";
@@ -45,4 +48,19 @@ export async function runPnpm(args: readonly string[], cwd = repositoryRoot) {
     throw new Error("Run this qualification through the pinned pnpm package script.");
   }
   return runNode([executable, ...args], cwd);
+}
+
+/** Resolve a fresh consumer online, then verify its exact native lock offline. */
+export async function qualifyConsumerInstall(cwd: string): Promise<void> {
+  const install = [
+    "install",
+    "--ignore-scripts",
+    "--strict-peer-dependencies",
+    "--config.engine-strict=true",
+  ];
+  await runPnpm([...install, "--lockfile-only"], cwd);
+  const lock = await readFile(join(cwd, "pnpm-lock.yaml"));
+  await runPnpm([...install, "--frozen-lockfile"], cwd);
+  await runPnpm([...install, "--frozen-lockfile", "--offline"], cwd);
+  assert.deepEqual(await readFile(join(cwd, "pnpm-lock.yaml")), lock);
 }
