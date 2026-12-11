@@ -3,7 +3,7 @@ import { mkdtemp, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { copyConsumer } from "./copy-consumer.ts";
-import { runPnpm } from "./command.ts";
+import { qualifyConsumerInstall, runPnpm } from "./command.ts";
 
 const root = await mkdtemp(join(tmpdir(), "renamed-foundation-consumer-"));
 const identity = randomUUID();
@@ -50,15 +50,7 @@ try {
   for (const path of ["packages", "architecture", "scripts", "tests"]) {
     await walk(path);
   }
-  const install = [
-    "install",
-    "--offline",
-    "--ignore-scripts",
-    "--strict-peer-dependencies",
-    "--config.engine-strict=true",
-  ];
-  await runPnpm([...install, "--lockfile-only"], root);
-  await runPnpm([...install, "--frozen-lockfile"], root);
+  await qualifyConsumerInstall(root);
   await runPnpm(["clean"], root);
   await runPnpm(["exec", "stack-toolchain", "fix", "--", ...rewrittenSources], root);
   await runPnpm(["quality:topology:write"], root);
