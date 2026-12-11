@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "censusRoots": [
+    "packages"
+  ],
+  "packageRoots": [
+    ".",
+    "packages/document",
+    "packages/document-contracts",
+    "packages/document-gm"
+  ],
+  "sourceRoots": [
+    "packages/document-contracts/src",
+    "packages/document-gm/src",
+    "packages/document/src"
+  ],
+  "testRoots": [
+    "tests/document",
+    "tests/document-gm"
+  ],
+  "excludedRoots": [
+    ".qualification",
+    "packages/document-contracts/.foundation-retired-evidence-",
+    "packages/document-contracts/dist",
+    "packages/document-contracts/src/.foundation-retired-evidence-",
+    "packages/document-gm/.foundation-retired-evidence-",
+    "packages/document-gm/dist",
+    "packages/document-gm/src/.foundation-retired-evidence-",
+    "packages/document/.foundation-retired-evidence-",
+    "packages/document/dist",
+    "packages/document/src/.foundation-retired-evidence-"
+  ],
+  "toolingFiles": [],
+  "derivedFrom": [
+    {
+      "path": "architecture/feature-module-standard.json",
+      "sha256": "9230138f0c01cceba38a406253bc56681098512073df6f41ef1edeaae0046240"
+    },
+    {
+      "path": "architecture/foundation/quality-source-coverage.yaml",
+      "sha256": "b0a5ce096fa576ce93252490c5c1b49ebd45c7a7d4d139b5284960a6625073fe"
+    }
+  ]
+}

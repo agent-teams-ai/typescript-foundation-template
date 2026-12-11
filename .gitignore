@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.qualification/
+*.tsbuildinfo
+.foundation/
+.agent-teams-local/
+.docs-protocol/cache/
+coverage/
+.cache/
+.foundation-retired-evidence-/

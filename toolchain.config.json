@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "profile": "typescript-node",
+  "typecheck": {
+    "projects": ["tsconfig.quality.json", "scripts/tsconfig.json", "tests/tsconfig.json"]
+  },
+  "lint": {
+    "config": ".oxlintrc.type-aware.json",
+    "paths": [
+      "packages/document-contracts/src",
+      "packages/document/src",
+      "packages/document-gm/src",
+      "scripts",
+      "tests"
+    ],
+    "syntax": {
+      "config": ".oxlintrc.json",
+      "paths": ["packages", "scripts", "tests"]
+    }
+  },
+  "format": {
+    "paths": ["packages", "scripts", "tests", "toolchain.config.json"]
+  }
+}

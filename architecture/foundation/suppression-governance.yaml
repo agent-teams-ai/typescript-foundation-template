@@ -1,0 +1,10 @@
+schemaVersion: 1
+governedRoots:
+  - packages/document-contracts/src
+  - packages/document/src
+  - packages/document-gm/src
+  - scripts
+  - tests
+nonWaivableRulePrefixes:
+  - architecture.
+waivers: []

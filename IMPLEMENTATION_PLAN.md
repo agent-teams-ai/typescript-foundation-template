@@ -1,0 +1,129 @@
+# TypeScript Foundation starter — implementation plan
+
+Status: local implementation and complete Node 26 qualification passed; released
+Foundation/FMS corrections, hosted onboarding and publication remain pending.
+Owner request: 11 December 2026.
+
+## Scope
+
+Create a public Apache-2.0 GitHub template for Node/TypeScript projects using the
+organization's existing language-neutral seed and exact released engineering
+tools. Its maintained example demonstrates a contract-only package, portable
+feature behavior, replaceable storage adapters and outer Get Modular composition.
+All npm packages remain private. No release, deployment or product qualification
+is implied by copying the template.
+
+## Delivery sequence
+
+1. Select and install the exact reviewed Foundation/FMS/Stack/Docs/GM cohort with
+   a native lock. Use the existing Foundation library-boundary recipe through
+   saved Plan, review and Apply for the three packages.
+2. Initialize portable Docs through dry-run, reviewed digest and explicit Apply
+   on POSIX. Keep AGENTS.md as the canonical agent route.
+3. Implement one document-title feature and an application-owned store contract.
+   Supply a memory adapter and a single-Host file-backed demonstration adapter.
+   Keep ORM, Node and GM imports out of public contracts and portable behavior.
+4. Assemble the feature through the actual public GM APIs. The Host selects the
+   adapter and owns its lifetime. Keep state outside the composed feature.
+5. Wire Foundation source policy, full FMS, source coverage, suppression policy,
+   strict compiler, Stack lint/format and complete native checks into CI.
+6. Run the same store contract against both adapters, GM refusal before effects,
+   real file restart and an independently installed packed consumer. Verify a
+   renamed copy uses its own configuration and contains no scratch paths.
+7. Document adaptation, component ownership and the maintenance route. Inherit
+   the Central Renovate preset; review exact cohort updates with frozen installs,
+   native checks and fresh consumer evidence. Runtime PostgreSQL, EF, LMU, Sync,
+   browser and Desktop integrations keep explicit applicability and entry gates.
+
+## Estimates and review
+
+| Area | Estimated handwritten LOC |
+| --- | ---: |
+| Contracts and runtime example | 180–350 |
+| Meaningful tests and consumer qualification | 250–450 |
+| Configuration and native tooling adapters | 300–550 |
+| Maintained documentation | 200–350 |
+
+Complexity: 5/10. Expected reliability after qualification: 8/10. Confidence in
+this bounded plan: 8/10. These are planning judgments, not measured reliability.
+Review the ownership design, actual source boundaries and final executed gates
+separately. Root owns publication, remote settings and cross-repository changes.
+The concrete [hosted setup matrix](BOOTSTRAP.md#hosted-setup-and-pending-authority)
+separates pending repository creation, Central inventory, first Docs admission,
+canonical caller pins, hosted results and remote enforcement. None is inherited
+from local preparation or from another consumer's registration.
+
+## Repository and onboarding decision
+
+The owner created public repository `agent-teams-ai/typescript-foundation-template`,
+GitHub ID `1493257728`, with default branch `main`. The prepared source is being
+published as a candidate; hosted checks, template settings and enforcement are
+separate observations.
+
+Select the existing managed generation-3 onboarding route for this organization
+consumer. Use a newly qualified exact published cohort, the real repository ID,
+a complete Central census and inventory handoff, and native digest-bound Plan/Apply.
+The selection is explicit project configuration under the existing setup request,
+not a separate authority mechanism or a claim that admission has passed. Keep
+portable source files until their native managed transition is reviewed and applied.
+
+## Evidence
+
+The first clean consumer exposed a repeated-PID terminal-evidence collision in
+Foundation 4.3.2. Its failed state is retained separately, unchanged. This fresh
+consumer uses the reviewed Foundation source candidate for native scaffolding.
+Source qualification does not qualify the published 4.3.2 artifact: the completed
+template must adopt the released correction and pass a new public frozen-install
+lane before publication. No native journal recovery is bypassed.
+
+Record actual source/artifact identity and commands only after they execute.
+Queued, cancelled, skipped, missing or failed work is never PASS. Historical
+scaffold receipts remain evidence of their original input identities; a copied
+project initializes its own authority and never reapplies those receipts.
+
+## Completed local qualification
+
+The selected cohort was installed through native pnpm with lifecycle scripts
+disabled and strict engines/peers. After configuration changes, native lock
+generation and a frozen offline installation both passed. The final `pnpm check`
+exited zero on Linux with Node 26.12.1 and pnpm 11.28.10. It executed:
+
+- strict build/typecheck and Stack syntax plus typed lint over production,
+  development scripts and tests; formatting, full FMS and generated topology;
+- native coverage, suppression, source and dependency policies; all five declared
+  Foundation engineering capabilities, development-only and registry assertions;
+- all 12 meaningful runtime tests, with no skips;
+- three separate native archive consumers: contracts only, ordinary library and
+  GM composition; each used native lock generation, frozen installation, strict
+  declaration consumption, runtime behavior and verified dependency closure;
+- four rejecting native source controls and a restored passing baseline;
+- a fresh uniquely renamed project and package scope, with native lock/frozen
+  installation, explicit Stack cleanup of rewritten source, full source checks,
+  runtime tests, Foundation and the three installed consumers again.
+
+A public Host input-snapshot regression failed against the preceding compiled
+implementation (one test, one failure), then passed after primitive command input
+was captured before asynchronous preparation. Independent source review covered
+the port snapshots, file commit/cleanup semantics, actual GM factories and the
+public Resources disposal contract. The full final route passed after those fixes.
+
+The file IO failure test covers a real pre-ownership filename-limit refusal and
+preservation of completed bytes. It does not establish injected post-open cleanup
+failure, multiprocess locking or power-loss recovery. The separate scaffold
+retirement correction has its own upstream OLD/RED and NEW/GREEN evidence.
+
+The final renamed consumer used project
+`qualification-67b4a77e-f56c-487a-a4b2-7bfbd83d9a1a` and scope
+`@qualification-67b4a77e-f56c-487a-a4b2-7bfbd83d9a1a/`. These are disposable
+qualification identities, not repository registrations or new runtime contracts.
+The rename route generates another identity on every execution.
+
+The remaining release gate must adopt the actual published Foundation scaffold
+correction and its associated FMS patch, refresh the exact admitted cohort and
+native lock, execute fresh native scaffold Plan/Apply operations in a clean
+consumer, and repeat the frozen full route. No future version number or hosted
+success is presumed. The hosted setup matrix owns the separate real repository,
+GitHub template flag, registration, canonical callers and enforcement. Its
+[first Docs admission section](BOOTSTRAP.md#first-docs-admission) records the
+existing managed generation-3 route and the still-unimplemented portable-first
+alternative; an owner decision and new qualification remain pending.
