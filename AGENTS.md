@@ -32,5 +32,7 @@ preview, skipped check, template copy or package installation. Read the maintain
 upgrade route before changing exact pins, policies or qualification evidence.
 
 <!-- agent-teams:portable-docs:start -->
+<!-- agent-teams-docs:route/v1 begin -->
 Use [.agents/skills/docs-authoring/SKILL.md](.agents/skills/docs-authoring/SKILL.md) for documentation.
+<!-- agent-teams-docs:route/v1 end -->
 <!-- agent-teams:portable-docs:end -->

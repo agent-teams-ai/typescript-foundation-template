@@ -6,17 +6,15 @@ Teams engineering tools. Every npm package is private. A copied project selects
 its own product scope, owners and runtime profiles.
 
 **Maintained public template:** GitHub's **Use this template** setting is enabled.
-This source adopts the published Foundation scaffold correction. A fresh consumer
-completed all three native Plan/review/Apply journeys using the public artifact,
-and the complete template check passed on Node 26.12.1, including independently
-installed packages, rejecting controls and a uniquely renamed project. The
-[qualification record](BOOTSTRAP.md#qualification-record) separates that proof
-from earlier hosted Node 24/26 runs and the final source's required CI.
-Managed Docs onboarding and remote administration/enforcement remain pending.
+The published Foundation scaffold correction and portable copy route passed the
+complete hosted Node 24/26 checks after [PR #5](https://github.com/agent-teams-ai/typescript-foundation-template/pull/5)
+and [PR #6](https://github.com/agent-teams-ai/typescript-foundation-template/pull/6).
+This source now adopts its genuinely qualified managed Docs cohort through native
+Plan/Apply. The [qualification record](BOOTSTRAP.md#qualification-record) preserves
+the exact earlier source and native operation evidence. Central census, hosted
+managed admission and remote required-check enforcement remain separate gates.
 The example qualifies its declared static Node profile; additional product
 profiles need their own evidence.
-The separate [hosted setup route](BOOTSTRAP.md#hosted-setup-and-pending-authority)
-lists remaining Central registration, managed Docs admission and remote readback.
 
 ## Start here
 
@@ -27,10 +25,14 @@ maintenance. Read [AGENTS.md](AGENTS.md) for the agent workflow and
 
 The root manifest owns the exact package manager and development tools; the
 workspace catalog owns the selected GM peer versions. Use the pinned Node version
-in `.node-version` or the other qualified CI matrix entry.
+in `.node-version` or the other qualified CI matrix entry. For the managed source,
+start on Node 26.12.1 on Linux x64; the Node 24 consumer option is described below.
+If the pinned pnpm is not already installed, install it using npm from that Node
+installation. [Corepack is no longer bundled with Node 25 and newer](https://nodejs.org/download/release/v25.8.0/docs/api/corepack.html).
 
 ```sh
-corepack enable
+npm install --global --ignore-scripts pnpm@11.28.10
+pnpm --version
 pnpm install --frozen-lockfile --ignore-scripts --config.engine-strict=true --strict-peer-dependencies
 pnpm check
 pnpm demo memory 0 "First document"
@@ -43,6 +45,31 @@ the retained document to revision two. A repeated expected revision returns a
 typed conflict and exit code two. The file adapter demonstrates sequential
 process restart and one active adapter instance per file; concurrent independent
 writers require a database adapter.
+
+For a permanent project, run the same native copy path with an absent absolute
+destination, your project ID and package scope:
+
+```sh
+pnpm template:copy -- /absolute/existing-parent/my-project my-project @my-org/
+```
+
+The command validates the source, initializes the copy's own portable Docs identity,
+regenerates its native lock and executes its source checks and independently
+installed consumers. It retains the successful directory. A Git source exports
+tracked working-tree files and refuses non-ignored untracked inputs; commit or
+stage maintained additions and remove unrelated local inputs before copying.
+`pnpm test:rename` executes that path with a unique temporary identity, also checks
+damaged managed assets and removes its directory. Permanent creation retains the
+positive validation without running that deliberately damaged fixture.
+Read [Starting another project](BOOTSTRAP.md#starting-another-project) for the
+GitHub template workflow, destination rules and registration of your own repository.
+
+Managed source inspection requires the qualified Node 26.12.1 controller on
+Linux x64. The final consumer checks run on the selected Node 24 or 26 process.
+When running this managed source on Node 24, set `TEMPLATE_DOCS_NODE26_EXECUTABLE`
+to an existing absolute Node 26.12.1 binary. CI installs both roles explicitly.
+A missing or wrong controller fails before the destination is created. A portable
+copy has no managed source binding and needs only its selected consumer runtime.
 
 ## A small feature with three independent consumers
 
@@ -79,11 +106,12 @@ ordinary compilation, explicit exports and real installed archive consumers.
 | `pnpm test` | Shared store semantics, persistence/restart and actual GM preparation/activation |
 | `pnpm test:packed` | Three isolated archive installations, frozen locks, public declarations, runtime behavior and dependency closure |
 | `pnpm test:boundaries` | Native source policy rejects forbidden portable/root imports and missing source/package ownership |
-| `pnpm test:rename` | A fresh project/scope copy regenerates its native lock and passes checks and installed consumers |
+| `pnpm test:rename` | Disposable native managed-to-portable or portable copy, real runtime checks and a damaged managed-asset refusal |
+| `pnpm template:copy -- DESTINATION PROJECT_ID @scope/` | The same native copy path, retaining a successful permanent project at an absent absolute destination |
 | `pnpm check` / `pnpm sdk:check` | The complete local qualification route |
 | `pnpm sdk:pack` | Clean compiler output and actual native package archives |
 | `pnpm docs:find --text document` | Portable Docs discovery before reading or changing an owned document |
-| `pnpm docs:protocol:check` | The fixed repository semantic Docs gate used by the admitted ordinary hosted caller |
+| `pnpm docs:protocol:check` | The fixed repository semantic Docs gate; hosted admission and enforcement require their own owner evidence |
 
 Foundation, FMS, Stack, Docs and `node-or-bun` remain development dependencies.
 Source policy v3 includes both production packages and root development tooling.

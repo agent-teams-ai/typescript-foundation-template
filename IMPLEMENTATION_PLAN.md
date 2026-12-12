@@ -1,13 +1,80 @@
 # TypeScript Foundation starter — implementation plan
 
-Status: template setting enabled and canonical bootstrap callers installed on
-`main`; complete post-merge Node 24/26 qualification and engineering inspection
-passed for `e1493dd9aa41fd678daf0be7ca15e6a537cc3db5`, including the published
-Foundation/FMS scaffold correction. The identity verifier also passed on the
-reviewed PR source. The portable-copy increment below requires its own final
-hosted source binding. Managed onboarding and remote owner administration and
-enforcement remain separate pending gates.
-Owner request: 11 December 2026.
+Status: template setting enabled; PR #5 and PR #6 delivered the published
+Foundation/FMS scaffold correction and native portable copy route. Complete
+post-main Node 24/26 checks and engineering inspection passed at
+`91a75ad997008478355958a745a7ff3f30049`. The current increment applies a genuinely
+qualified managed Docs cohort and reuses native ownership for both disposable
+and persistent portable copies. Its final source requires its own hosted checks.
+Central census, first hosted managed admission and remote enforcement remain
+separate owner gates.
+Owner requests: 11 December 2026; readiness and maintenance review on 12 December 2026.
+
+## Current readiness correction — 12 December 2026
+
+The new review checks first use, copy boundaries, released tool provenance,
+maintenance and actual hosted authority independently. All selected own tools are
+still their latest published stable versions: Foundation 4.3.3, FMS 0.4.16, Docs
+0.7.3, managed adapter 0.11.2, Stack 0.6.0, node-or-bun 0.3.0, GM core/assembly
+0.8.0 and Resources 0.2.3. Foundation/FMS provenance points to producer main
+`c7253c803529f57aef94c259cdbcaefd75fe1b79`; the other adopted package APIs have
+not changed since publication. Retain the qualified Node 26.12.1 controller,
+Node 24.22.3 consumer and pnpm 11.28.10 tuple. A newer unrelated upstream tag
+does not replace an exact qualified closure.
+
+Bounded implementation in the existing PR #7:
+
+1. Make cold setup executable with an explicit pinned pnpm installation. Node 26
+   does not bundle Corepack. Put the first-project and maintenance navigation
+   before historical administration records; repair the stale admission anchor.
+2. Select Git source files with Git's own index and ignore handling. Copy current
+   working-tree bytes, retain tracked files even if a later ignore rule matches,
+   and reject non-ignored untracked inputs for a permanent copy. Disposable
+   development qualification still includes new non-ignored source files.
+   Git selection follows the existing read-only native ownership guards and
+   precedes destination creation. Git errors must not select the directory
+   fallback; a worktree's `.git` metadata file still selects the Git route.
+   Preserve the existing portable-to-portable directory route without Git;
+   document that its clean source directory is the caller's responsibility.
+   Exclude the existing native temporary directories and Docs cache in both
+   routes. Do not add a secret-name denylist, source manifest or ignore parser.
+3. Keep actual managed source validation and every positive consumer gate in
+   both modes. Run the deliberately damaged managed-asset fixture only in
+   disposable qualification, not while creating a user's permanent project.
+4. Verify real filesystem selection with inert local fixtures, rejected output
+   and source preservation. Run the complete native gate on physical Node
+   26.12.1 and 24.22.3, and exercise retained managed-to-portable followed by
+   portable-to-portable copying. Hosted results must bind the final PR source.
+
+Estimated handwritten production change: 60–100 LOC; focused regression tests:
+50–90 LOC; current guidance: 50–100 LOC. Complexity: 4/10; expected reliability
+after qualification: 8/10; confidence: 8/10. These are planning judgments.
+Review rounds cover native ownership/toolchain, Git/file boundaries and final
+source plus actual qualification. The integration owner edits shared guidance
+and publishes; the copy implementation has one owner. No package or lock update
+is required for these fixes.
+
+The first two independent plan reviews accepted this scope with explicit checks
+for tracked-but-now-ignored inputs, worktree metadata files, refusal before
+destination creation, and preservation of the native ownership diagnostic before
+Git commands. The final review must inspect implementation and executed results;
+this plan review alone is not delivery approval.
+
+Keep the existing two complete CI lanes and check names. The latest completed
+PR run used 190 runner seconds across both jobs; this correction does not justify
+a new change-selector framework. Existing conditional workflow/event ownership
+and final required-check semantics remain unchanged.
+
+Delivery also requires the existing genuine Central census, first hosted Docs
+admission and additive remote protection readback. Central #604 supplied the
+native three-file inventory handoff repair; it did not produce a census. The
+latest scheduled observer still cannot prove complete private-repository
+visibility. A separate full-fleet audit selects a later Agent Runtime nightly
+Docs run with the same job prefix as its canonical push. Its minimal correction
+belongs to Runtime's nightly caller and existing contract tests; Runtime's
+explicit owner pause currently prevents applying it. Neither observation is
+reclassified as a template source failure or bypassed by changing an authority
+record. Resolve those actual owner gates before declaring complete onboarding.
 
 ## Scope
 
@@ -71,8 +138,9 @@ Select the existing managed generation-3 onboarding route for this organization
 consumer. Use a newly qualified exact published cohort, the real repository ID,
 a complete Central census and inventory handoff, and native digest-bound Plan/Apply.
 The selection is explicit project configuration under the existing setup request,
-not a separate authority mechanism or a claim that admission has passed. Keep
-portable source files until their native managed transition is reviewed and applied.
+not a separate authority mechanism or a claim that admission has passed. The native managed transition has now been reviewed and applied from the genuine
+qualified Central projection; earlier portable preimages and native outputs retain
+their original evidence.
 
 ## Evidence
 
@@ -131,7 +199,7 @@ The released correction now has its own
 The final adopted source still requires its hosted delivery checks. The hosted
 setup matrix owns the separate real repository,
 GitHub template flag, registration, canonical callers and enforcement. Its
-[first Docs admission section](BOOTSTRAP.md#first-docs-admission) records the
+[first Docs admission section](BOOTSTRAP.md#first-managed-docs-adoption-and-hosted-admission) records the
 existing managed generation-3 route and the still-unimplemented portable-first
 alternative. The existing managed route is selected; its new qualification
 remains pending.
@@ -184,6 +252,9 @@ admission. No copied receipt, preparation input or green source check substitute
 for those results.
 
 ## Managed identity boundary for renamed consumers
+
+The following paragraphs record the intermediate protection delivered by PR #4.
+The current managed-copy successor is described in the final section below.
 
 The existing [rename gate](scripts/renamed-consumer.ts) now refuses a source with
 `architecture/foundation/docs-consumer-integration.json` before creating or
@@ -289,6 +360,9 @@ remote administration/enforcement remain separate completion steps.
 
 ## Native authority for portable renamed copies
 
+This section records the portable increment delivered by PR #6 and its original
+acceptance criteria. Its completed hosted baseline is recorded in BOOTSTRAP.md.
+
 PR #5 delivered the published correction at
 `e1493dd9aa41fd678daf0be7ca15e6a537cc3db5`. Its post-main
 [Node 24/26 native CI](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48931331227)
@@ -326,3 +400,46 @@ actual native managed Plan/Apply source snapshot, bounded exclusion of its
 repository-bound authority and evidence, and a real positive managed-copy proof
 are still required before enabling that separate route. Census, hosted managed
 admission and remote enforcement retain their own owners and evidence.
+
+## Managed source and permanent portable copies
+
+Central #602 actually delivered the `docs-2026-12-12-typescript-starter-v3` cohort
+qualification at `20ad08e28eefd7f737a5946d943accd8130f5890`. The existing native
+registry validator and repository selector confirmed the real Template ID before
+schema-4 input preparation. The bounded native Plan performed five managed writes
+through its exact reviewed digest; the subsequent check reported all five assets
+`exact-current`. Raw [native evidence](plans/managed-docs-2026-12-12/native-apply.json)
+records a fresh operation after executor restoration. Earlier outputs remain
+separate historical evidence, and historical scaffold outputs are unchanged.
+
+The new [copy source adapter](scripts/managed-copy-source.ts) uses public managed
+SDK ownership and canonical exports. It does not validate managed state itself or
+invent receipt authority. The existing finite process helper accepts an explicitly
+absolute controller executable. Actual Node 26.12.1 performs managed source checks;
+actual Node 24.22.3 or 26.12.1 performs the final portable consumer checks. A missing,
+wrong or non-observing controller fails closed. CI retains the real controller path
+before switching to its consumer matrix lane.
+
+The exact observed managed route and selected source binding leave only the copy.
+Native portable init creates three absent files and replaces its AGENTS block; the
+other 13 targets must remain current. Ordinary portable copies retain the two-create
+path delivered by PR #6. Source input, unselected architecture and historical
+records never enter blanket replacement. A genuine managed fixture must pass native
+inspection before a single damaged skill triggers its exact native diagnostic.
+The opaque read-only refusal still precedes controller selection. The portable
+custom-policy control now proves a fresh native 17-current baseline before mutation.
+
+`pnpm template:copy -- DESTINATION PROJECT_ID @scope/` retains a successful
+permanent project while `pnpm test:rename` uses the same implementation with a
+unique disposable identity. The persistent alias requires all three arguments
+before source preflight. Exclusive absent-directory creation, real source/parent
+path checks and bounded identity syntax precede copy writes. Both routes require
+native lock generation, online/offline frozen installation, native Docs Plan/Apply,
+source/runtime/Foundation checks and independent installed packages. Source-bound
+Central census and hosted admission remain separate prerequisites for remote PASS.
+
+Estimated custom change: 240–340 lines before implementation, plus native outputs
+and current guidance. Complexity: 5/10; expected reliability after qualification:
+8/10; initial confidence: 7/10. These are planning judgments, not measured reliability.
+The owning [bootstrap guide](BOOTSTRAP.md#starting-another-project) describes the
+executable persistent route and the real managed/portable authority boundary.

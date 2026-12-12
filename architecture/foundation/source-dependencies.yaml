@@ -64,10 +64,10 @@ boundaries:
   - id: repository.tools
     dependencyMode: development
     roots: [scripts]
-    entrypoints: [scripts/command.ts]
+    entrypoints: [scripts/command.ts, scripts/copy-consumer.ts]
     allow:
       boundaries: []
-      packages: ["@agent-teams/docs-protocol", "@agent-teams/feature-module-standard", node-or-bun]
+      packages: ["@agent-teams/docs-protocol", "@agent-teams/docs-protocol-agent-teams", "@agent-teams/feature-module-standard", node-or-bun]
       builtins: [node:assert/strict, node:crypto, node:fs/promises, node:os, node:path, node:url]
       runtimeReferences: []
   - id: repository.tests
@@ -76,6 +76,6 @@ boundaries:
     entrypoints: []
     allow:
       boundaries: [repository.tools, document.ports, document.composition, document.memory, document.file, document.gm, document.host]
-      packages: ["@starter/document", "@starter/document-contracts", "@starter/document-gm", "@get-modular/assembly", "@get-modular/core", "@get-modular/resources"]
+      packages: ["@agent-teams/docs-protocol", "@starter/document", "@starter/document-contracts", "@starter/document-gm", "@get-modular/assembly", "@get-modular/core", "@get-modular/resources"]
       builtins: [node:assert/strict, node:fs/promises, node:module, node:os, node:path, node:test, node:url]
       runtimeReferences: []
