@@ -8,5 +8,5 @@ catalog:
 strictPeerDependencies: true
 autoInstallPeers: true
 minimumReleaseAgeExclude:
-  - '@agent-teams/engineering-foundation@4.3.2'
-  - '@agent-teams/feature-module-standard@0.4.15'
+  - '@agent-teams/engineering-foundation@4.3.3'
+  - '@agent-teams/feature-module-standard@0.4.16'
