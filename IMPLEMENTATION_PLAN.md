@@ -1,9 +1,9 @@
 # TypeScript Foundation starter — implementation plan
 
-Status: candidate published; complete local Node 26 qualification passed.
-The first hosted run found a cold-consumer installation defect; its correction
-requires fresh hosted verification. Released Foundation/FMS corrections and
-managed onboarding remain pending.
+Status: candidate published; the cold-consumer correction passed complete hosted
+qualification on both Node 24 and 26, including the post-merge main result.
+Publication/adoption of the Foundation/FMS scaffold corrections, GitHub template
+setting, managed onboarding and remote enforcement remain pending.
 Owner request: 11 December 2026.
 
 ## Scope
@@ -148,3 +148,30 @@ The corrected complete `pnpm check` passed locally on Node 26.12.1 and pnpm
 11.28.10, including the uniquely renamed project
 `qualification-42c7c260-b78e-46d6-8a69-82212218dc37`. This local result does not
 replace a new run on clean hosted runners for both supported Node versions.
+
+## Hosted qualification and current remainder
+
+[PR #1](https://github.com/agent-teams-ai/typescript-foundation-template/pull/1)
+merged the cold-consumer correction at
+`e8ba7c467393bb93a85296a81460da35e98c686b`. Both PR lanes passed; the separate
+[post-merge run 48894924992](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48894924992)
+also passed the complete native gate on Node 24.22.3 and 26.12.1. This includes
+all 12 runtime tests, all five Foundation capabilities, all three independently
+installed package consumers, four rejecting controls and the freshly renamed
+project journey in each lane. The failed initial run above remains historical.
+
+Central #594 and #598 are merged, with protected main
+`28c6ba8a15cb0703eb57549202c7bf18b974afb3` and successful post-merge CI. The
+first managed-onboarding preparation is published for review in
+[Central #599](https://github.com/agent-teams-ai/.github/pull/599). It retains the
+observed inventory credential failure and the remaining native qualification
+steps. Before accepting a renamed managed snapshot, the existing copy/rename
+route must exclude original bound inputs/state/evidence and initialize the
+copy's own portable Docs configuration through native Plan/Apply. The current
+portable-source result does not qualify that later managed-source journey.
+
+Continue the existing release/adoption and hosted setup steps above. The template
+flag and required-check enforcement still need actual provider readback; a
+complete Central census and new managed Cohort qualification remain prerequisites
+for first admission. No copied receipt, preparation input or green source check
+substitutes for those results.

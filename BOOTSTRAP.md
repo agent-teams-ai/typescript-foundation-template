@@ -16,8 +16,9 @@ guidance uses owner links; executed evidence binds immutable source and artifact
 - SDK route: Library profile. Service and Native profiles are optional future
   adoptions with their own service/binding and installed-consumer evidence.
 
-The template's hosted checks, registration and remote required-check enforcement
-remain pending until their actual hosted observations pass.
+The template's native Node 24/26 hosted checks passed for the source recorded
+in the [qualification record](#qualification-record). Central registration,
+managed Docs admission and remote required-check enforcement remain pending.
 Copying the source does not transfer registration, permissions or qualification.
 
 ## Hosted setup and pending authority
@@ -31,11 +32,11 @@ or remote enforcement.
 | --- | --- | --- |
 | Repository creation | Read the actual numeric repository ID, full name, organization ownership, default branch, visibility, template flag and first source head | Repository created: ID `1493257728`, public, `main`; template flag remains false |
 | Central inventory | Register a source-bound record with that actual ID through the existing registration owner | Pending; a `pending_classification` supplement does not admit a Docs consumer |
-| Engineering admission | Render `.github/workflows/repository-admission.yml` with `node scripts/check-repository-admission.ts render QUALIFIED_PROTECTED_MAIN_SHA`; run the Central inert inspector against this source | Pending admitted released cohort and canonical caller; inspector success means `configured_not_qualified` |
+| Engineering admission | Render `.github/workflows/repository-admission.yml` with `node scripts/check-repository-admission.ts render QUALIFIED_PROTECTED_MAIN_SHA`; run the Central inert inspector against this source | Current tuple admission delivered by Central #594; template caller/inspection and the later scaffold-patch tuple remain pending; inspector success means `configured_not_qualified` |
 | Commit identity | Render `.github/workflows/commit-author-identity.yml` through the existing identity onboarding command at `77a0f46cbfc7688cbabbe12ee819e50ba6f64234` | Pending canonical installation, actual PR execution and owner setup/readback |
 | Ordinary Docs registration | Existing Central Docs policy binds the real ID/name, active organization ownership, `docs_role: consumer`, `protocol_required: true`, admitted status and profile `docs.config.yaml` | Pending first repository admission; no copied managed record or invented receipt |
-| Ordinary Docs caller | Render `.github/workflows/docs-protocol.yml` with `node scripts/verify-docs-consumer-gate.mjs render-portable-caller RESULTING_PROTECTED_MAIN_SHA` | Pending the qualified controller successor and admitted repository |
-| Native CI | Unconditional Ubuntu jobs execute the complete `pnpm check` on the two configured Node versions | Configured locally; no hosted execution claim |
+| Ordinary Docs caller | Render `.github/workflows/docs-protocol.yml` with `node scripts/verify-docs-consumer-gate.mjs render-portable-caller RESULTING_PROTECTED_MAIN_SHA` | Controller successor delivered; this repository still needs its first managed admission before ordinary caller installation |
+| Native CI | Unconditional Ubuntu jobs execute the complete `pnpm check` on the two configured Node versions | Both lanes passed at `e8ba7c467393bb93a85296a81460da35e98c686b`; see the [qualification record](#qualification-record) |
 | Required checks and repository settings | Observe real check contexts and their integration IDs, apply the owning additive rules, and read back enforcement and Actions PR creation/approval settings | Pending owner administration and independent readback |
 
 The exact identity renderer is:
@@ -58,9 +59,10 @@ the registered consumer profile. All four hosted authorization, structural,
 qualification and semantic jobs must succeed; the final required context remains
 `docs-protocol / docs-protocol-check`.
 
-The current delivery dependencies are Central
-[cohort admission PR #594](https://github.com/agent-teams-ai/.github/pull/594), then
-[producer contract successor PR #598](https://github.com/agent-teams-ai/.github/pull/598).
+Central [tuple admission PR #594](https://github.com/agent-teams-ai/.github/pull/594)
+and [producer contract successor PR #598](https://github.com/agent-teams-ai/.github/pull/598)
+were delivered in that order. Their resulting protected main is
+`28c6ba8a15cb0703eb57549202c7bf18b974afb3`, with successful post-merge CI.
 They do not admit this new repository identity. A future released scaffold fix
 also needs its own reviewed exact engineering tuple; the current cohort admission
 does not automatically accept a later Foundation version. Render final callers
@@ -201,8 +203,16 @@ strict typing, full syntax/typed lint, FMS, Docs, all five declared Foundation
 engineering capabilities, 12 runtime tests with no skips, three separate packed
 consumers, four rejecting source-policy controls and a fresh uniquely renamed
 consumer. The [implementation plan](IMPLEMENTATION_PLAN.md#completed-local-qualification)
-records the actual scope and the input-capture regression. The configured Node 24
-hosted lane is not yet an observed result.
+records the actual scope and the input-capture regression.
+
+After the cold-consumer fix in [PR #1](https://github.com/agent-teams-ai/typescript-foundation-template/pull/1),
+the [post-merge hosted run 48894924992](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48894924992)
+passed on both Node 24.22.3 and 26.12.1 for source
+`e8ba7c467393bb93a85296a81460da35e98c686b`. Each lane ran the complete native
+gate, all 12 runtime tests, five Foundation capabilities, three independently
+installed packed consumers, four rejecting controls and its own renamed-project
+qualification. These are dated execution results; later source changes require
+their own applicable checks. Managed admission and remote enforcement are separate.
 
 The initial scaffold failure is retained for upstream repair. Native recovery
 has not been bypassed. Completed private retirement directories remain on disk
@@ -223,9 +233,10 @@ across fresh CLI invocations reusing a process ID. The upstream regression prove
 old-runtime failure and new-runtime success with preserved completed evidence.
 The template must adopt the actual published Foundation correction and associated
 FMS patch, regenerate its native lock, and repeat fresh native scaffold Plan/Apply
-and a clean frozen full qualification before remote delivery. Their next version
+and a clean frozen full qualification before declaring the published starter
+fully qualified. The source candidate is already public; the corrections' next version
 numbers are not yet published. The local result above uses the currently pinned
-released checker cohort; it does not establish the pending patched artifacts,
+released checker cohort; the local and hosted results do not establish the pending patched artifacts,
 hosted admission or remote required-check enforcement.
 
 The reciprocal maintenance navigation is introduced by
