@@ -1,9 +1,10 @@
 # TypeScript Foundation starter — implementation plan
 
-Status: candidate published; the cold-consumer correction passed complete hosted
-qualification on both Node 24 and 26, including the post-merge main result.
-Publication/adoption of the Foundation/FMS scaffold corrections, GitHub template
-setting, managed onboarding and remote enforcement remain pending.
+Status: template setting enabled and canonical bootstrap callers installed on
+`main`; complete post-merge Node 24/26 qualification and engineering inspection
+passed for `bc9feab857e1f03baff316695ae4f3010920080e`. Publication/adoption of
+the Foundation/FMS scaffold corrections, managed onboarding and remote owner
+administration/enforcement remain pending.
 Owner request: 11 December 2026.
 
 ## Scope
@@ -51,16 +52,18 @@ this bounded plan: 8/10. These are planning judgments, not measured reliability.
 Review the ownership design, actual source boundaries and final executed gates
 separately. Root owns publication, remote settings and cross-repository changes.
 The concrete [hosted setup matrix](BOOTSTRAP.md#hosted-setup-and-pending-authority)
-separates the created repository from pending Central inventory, first Docs admission,
-canonical caller pins, hosted results and remote enforcement. None is inherited
-from local preparation or from another consumer's registration.
+separates the created template, installed canonical callers and hosted results
+from pending Central inventory, first Docs admission and remote enforcement.
+None is inherited from local preparation or from another consumer's registration.
 
 ## Repository and onboarding decision
 
 The owner created public repository `agent-teams-ai/typescript-foundation-template`,
 GitHub ID `1493257728`, with default branch `main`. All 99 prepared source files
 were published at `73b794493c82bb0b79e4a31ee827d700f0d4abe5` as a candidate.
-Hosted checks, template settings and enforcement are separate observations.
+The repository API later confirmed `is_template: true` on 12 December 2026;
+[the bootstrap record](BOOTSTRAP.md#qualification-record) binds that observation
+separately from actual hosted checks and pending remote enforcement.
 
 Select the existing managed generation-3 onboarding route for this organization
 consumer. Use a newly qualified exact published cohort, the real repository ID,
@@ -170,30 +173,37 @@ route must exclude original bound inputs/state/evidence and initialize the
 copy's own portable Docs configuration through native Plan/Apply. The current
 portable-source result does not qualify that later managed-source journey.
 
-Continue the existing release/adoption and hosted setup steps above. The template
-flag and required-check enforcement still need actual provider readback; a
-complete Central census and new managed Cohort qualification remain prerequisites
-for first admission. No copied receipt, preparation input or green source check
-substitutes for those results.
+The template flag is now confirmed enabled. Continue the existing release/adoption
+and hosted setup steps above: identity administration and required-check
+enforcement still need their owning setup and provider readback; a complete
+Central census and new managed Cohort qualification remain prerequisites for first
+admission. No copied receipt, preparation input or green source check substitutes
+for those results.
 
 ## Independent caller setup
 
-Add the exact existing Central engineering and commit-identity callers before
-managed Docs onboarding. Their source owners are unchanged; the engineering
-workflow's real inert inspector and both full native Node lanes are the
-acceptance checks for this configuration. Both native caller renderers were
-executed with the reviewed Central tooling. The first local and hosted inert
+[PR #3](https://github.com/agent-teams-ai/typescript-foundation-template/pull/3)
+installed the exact existing Central engineering and commit-identity callers on
+`main` before managed Docs onboarding. Their source owners are unchanged; both
+native caller renderers were executed with the reviewed Central tooling. The first local and hosted inert
 inspections returned the same three module-source/exclusion issues. That failed
 [hosted run](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48906440472)
 remains historical.
 
-Remove the six blanket private-evidence directory exclusions and regenerate the
-quality topology with the installed FMS projector. The existing published
-Foundation reader recognizes only verified canonical hardlink duplicates;
-unrecognized source remains covered. The same unchanged Central inspector now
-reports `configured_not_qualified`, no issues and 28 inspected paths. Recovery
-evidence and the production-subtree guard remain intact. The final source still
-requires its own hosted inspection and both complete native Node lanes.
+The six blanket private-evidence directory exclusions were removed and the
+quality topology regenerated with the installed FMS projector. The existing
+published Foundation reader recognizes only verified canonical hardlink duplicates;
+unrecognized source remains covered. Recovery evidence and the production-subtree
+guard remain intact.
+
+The actual post-merge source `bc9feab857e1f03baff316695ae4f3010920080e` passed
+[complete Node 24/26 CI](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48909190113)
+and the unchanged
+[hosted engineering inspector](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48909190494).
+The inspector returned `configured_not_qualified`, no issues and 28 inspected
+paths. The [qualification record](BOOTSTRAP.md#qualification-record) binds the
+complete native gate and independent renamed consumers to that exact source;
+later source changes require their own checks.
 
 The identity caller retains its qualified implementation pin. Its existing
 owner-admin dry-run/expected-head Apply, first later PR result and remote rule

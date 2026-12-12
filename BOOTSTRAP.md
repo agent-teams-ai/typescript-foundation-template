@@ -30,13 +30,13 @@ or remote enforcement.
 
 | Owner step | Concrete configuration or observation | Current state |
 | --- | --- | --- |
-| Repository creation | Read the actual numeric repository ID, full name, organization ownership, default branch, visibility, template flag and first source head | Repository created: ID `1493257728`, public, `main`; template flag remains false |
+| Repository creation | Read the actual numeric repository ID, full name, organization ownership, default branch, visibility, template flag and first source head | Repository created: ID `1493257728`, public, `main`; the [GitHub repository API](https://api.github.com/repos/agent-teams-ai/typescript-foundation-template) reported `is_template: true` on 12 December 2026 |
 | Central inventory | Register a source-bound record with that actual ID through the existing registration owner | Pending; a `pending_classification` supplement does not admit a Docs consumer |
-| Engineering admission | Render `.github/workflows/repository-admission.yml` with `node scripts/check-repository-admission.ts render QUALIFIED_PROTECTED_MAIN_SHA`; run the Central inert inspector against this source | Canonical caller is included in this source at installed Central `28c6ba8a15cb0703eb57549202c7bf18b974afb3`; its hosted inspection must pass as `configured_not_qualified`. The later scaffold-patch tuple remains separate |
-| Commit identity | Render `.github/workflows/commit-author-identity.yml` through the existing identity onboarding command at `77a0f46cbfc7688cbabbe12ee819e50ba6f64234` | Canonical caller is included at the retained trusted `77a0f46cbfc7688cbabbe12ee819e50ba6f64234` implementation; live owner setup/readback and a real later PR execution remain pending |
+| Engineering admission | Render `.github/workflows/repository-admission.yml` with `node scripts/check-repository-admission.ts render QUALIFIED_PROTECTED_MAIN_SHA`; run the Central inert inspector against this source | Canonical caller is installed on `main` at Central `28c6ba8a15cb0703eb57549202c7bf18b974afb3`; [post-merge inspection 48909190494](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48909190494) passed for `bc9feab857e1f03baff316695ae4f3010920080e` as `configured_not_qualified`, with zero issues and 28 inspected paths. The later scaffold-patch tuple remains separate |
+| Commit identity | Render `.github/workflows/commit-author-identity.yml` through the existing identity onboarding command at `77a0f46cbfc7688cbabbe12ee819e50ba6f64234` | Canonical caller is installed on `main` at the retained trusted `77a0f46cbfc7688cbabbe12ee819e50ba6f64234` implementation; live owner setup/readback and a real later PR execution remain pending |
 | Ordinary Docs registration | Existing Central Docs policy binds the real ID/name, active organization ownership, `docs_role: consumer`, `protocol_required: true`, admitted status and profile `docs.config.yaml` | Pending first repository admission; no copied managed record or invented receipt |
 | Ordinary Docs caller | Render `.github/workflows/docs-protocol.yml` with `node scripts/verify-docs-consumer-gate.mjs render-portable-caller RESULTING_PROTECTED_MAIN_SHA` | Controller successor delivered; this repository still needs its first managed admission before ordinary caller installation |
-| Native CI | Unconditional Ubuntu jobs execute the complete `pnpm check` on the two configured Node versions | Both lanes passed at `e8ba7c467393bb93a85296a81460da35e98c686b`; see the [qualification record](#qualification-record) |
+| Native CI | Unconditional Ubuntu jobs execute the complete `pnpm check` on the two configured Node versions | Both lanes passed after merge at `bc9feab857e1f03baff316695ae4f3010920080e` in [run 48909190113](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48909190113); see the [qualification record](#qualification-record) |
 | Required checks and repository settings | Observe real check contexts and their integration IDs, apply the owning additive rules, and read back enforcement and Actions PR creation/approval settings | Pending owner administration and independent readback |
 
 The exact identity renderer is:
@@ -79,8 +79,9 @@ a new project's registration.
 
 ### Independent engineering and identity setup
 
-The two canonical callers can be installed before the first managed Docs
-admission. They come from the existing Central owners at
+The two canonical callers were installed on `main` through
+[PR #3](https://github.com/agent-teams-ai/typescript-foundation-template/pull/3),
+before the first managed Docs admission. They come from the existing Central owners at
 `28c6ba8a15cb0703eb57549202c7bf18b974afb3`: the exact
 `renderRepositoryAdmissionCaller` literal and the identity caller fixture.
 Both callers were rendered by their existing native CLI owners after the
@@ -93,14 +94,16 @@ canonical hardlink duplicates through the published Repository Mutation owner;
 unrecognized files remain visible to source coverage. No recovery evidence is
 removed and the Central guard is unchanged.
 
-The same native inspector now reports `configured_not_qualified`, with no issues
-and 28 inspected paths. That is a source-configuration result. The hosted inspector
-must also pass on the actual final source; the complete native consumer CI remains
-a separate gate. The inert inspector never executes consumer code or grants Docs
-admission.
+The unchanged native inspector also passed in the
+[post-merge hosted run](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48909190494)
+on `bc9feab857e1f03baff316695ae4f3010920080e`: `configured_not_qualified`, no
+issues and 28 inspected paths. The separate complete native consumer CI passed
+on that same source. These are source-configuration and consumer-check results;
+the inert inspector never executes consumer code or grants Docs admission.
 
-After the identity caller is on the real default branch, run the current
-Central owner's existing dry-run and then its reviewed, expected-head Apply:
+The identity caller is now on the real default branch. Its remaining owner
+administration uses the current Central owner's existing dry-run and then its
+reviewed, expected-head Apply:
 
 ```sh
 node scripts/onboard-commit-author-identity.mjs --repo agent-teams-ai/typescript-foundation-template
@@ -251,12 +254,32 @@ installed packed consumers, four rejecting controls and its own renamed-project
 qualification. These are dated execution results; later source changes require
 their own applicable checks. Managed admission and remote enforcement are separate.
 
+[PR #3](https://github.com/agent-teams-ai/typescript-foundation-template/pull/3)
+installed both canonical bootstrap callers and corrected the blanket source
+exclusions at `bc9feab857e1f03baff316695ae4f3010920080e`. Its separate
+[post-merge CI 48909190113](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48909190113)
+passed the complete `pnpm check` on Node 24.22.3 and 26.12.1 with pnpm 11.28.10.
+Each lane passed all 12 runtime tests without skips, all five Foundation
+capabilities, all three packed consumers, four rejecting controls and its own
+freshly renamed project. The
+[post-merge engineering inspection](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48909190494)
+and [CodeQL](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48909188841)
+also passed on that source. These observations were read from their completed
+attempt-1 runs; later changes require their own checks.
+
+The repository API separately confirmed `is_template: true` on 12 December 2026
+at 01:23:13 UTC, for repository ID `1493257728`, public visibility and default
+branch `main`. This enables template creation; it does not complete registration,
+managed Docs qualification or remote enforcement. The installed identity caller
+still needs an actual subsequent PR result and its owner administration/readback.
+
 The initial scaffold failure is retained for upstream repair. Native recovery
-has not been bypassed. Completed private retirement directories remain on disk
-and are excluded from Git and production census by their exact native-owned
-paths. New package adoption must declare its real source roles and legitimate
-generated/private state in the FMS profile, then regenerate the quality topology.
-Do not exclude handwritten source or delete unresolved recovery evidence.
+has not been bypassed. Completed private retirement evidence remains on disk and
+is ignored by Git. The native Foundation reader removes only verified canonical
+hardlink duplicates from production census; an unknown source in those directories
+remains covered. New package adoption must declare its real source roles and
+legitimate generated roots, then regenerate the quality topology. Do not exclude
+handwritten source or delete unresolved recovery evidence.
 
 Completed preparation uses a fresh Git-backed consumer: three native Foundation
 library-boundary Plans were reviewed and applied through the reviewed source
