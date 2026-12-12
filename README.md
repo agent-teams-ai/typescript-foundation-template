@@ -5,15 +5,16 @@ replaceable storage adapters, actual Get Modular composition and the shared Agen
 Teams engineering tools. Every npm package is private. A copied project selects
 its own product scope, owners and runtime profiles.
 
-**Published candidate:** the complete native checks passed on clean hosted runners
-with Node 24.22.3 and 26.12.1, including independently installed packages and a
-renamed project. The [qualification record](BOOTSTRAP.md#qualification-record)
-binds those results to the actual published source. GitHub's template setting,
-trusted onboarding, required-check enforcement, and publication/adoption of the
-Foundation scaffold correction remain pending. The current example qualifies
+**Published template candidate:** GitHub's **Use this template** setting is enabled.
+The complete native checks passed on Node 24.22.3 and 26.12.1 after the bootstrap
+callers were merged, including independently installed packages and a renamed
+project. The [qualification record](BOOTSTRAP.md#qualification-record) binds those
+results and the successful engineering inspection to the actual published source.
+Managed Docs onboarding, required-check enforcement, and publication/adoption of
+the Foundation scaffold correction remain pending. The current example qualifies
 its declared static Node profile; additional product profiles need their own evidence.
 The separate [hosted setup route](BOOTSTRAP.md#hosted-setup-and-pending-authority)
-lists required Central registration, trusted caller admission and remote readback.
+lists remaining Central registration, managed Docs admission and remote readback.
 
 ## Start here
 
