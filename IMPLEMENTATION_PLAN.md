@@ -1,12 +1,13 @@
 # TypeScript Foundation starter — implementation plan
 
-Status: template setting enabled and canonical bootstrap callers installed on
-`main`; complete post-merge Node 24/26 qualification and engineering inspection
-passed for `e1493dd9aa41fd678daf0be7ca15e6a537cc3db5`, including the published
-Foundation/FMS scaffold correction. The identity verifier also passed on the
-reviewed PR source. The portable-copy increment below requires its own final
-hosted source binding. Managed onboarding and remote owner administration and
-enforcement remain separate pending gates.
+Status: template setting enabled; PR #5 and PR #6 delivered the published
+Foundation/FMS scaffold correction and native portable copy route. Complete
+post-main Node 24/26 checks and engineering inspection passed at
+`91a75ad997008478355958a745a7ff3f30049`. The current increment applies a genuinely
+qualified managed Docs cohort and reuses native ownership for both disposable
+and persistent portable copies. Its final source requires its own hosted checks.
+Central census, first hosted managed admission and remote enforcement remain
+separate owner gates.
 Owner request: 11 December 2026.
 
 ## Scope
@@ -71,8 +72,9 @@ Select the existing managed generation-3 onboarding route for this organization
 consumer. Use a newly qualified exact published cohort, the real repository ID,
 a complete Central census and inventory handoff, and native digest-bound Plan/Apply.
 The selection is explicit project configuration under the existing setup request,
-not a separate authority mechanism or a claim that admission has passed. Keep
-portable source files until their native managed transition is reviewed and applied.
+not a separate authority mechanism or a claim that admission has passed. The native managed transition has now been reviewed and applied from the genuine
+qualified Central projection; earlier portable preimages and native outputs retain
+their original evidence.
 
 ## Evidence
 
@@ -185,6 +187,9 @@ for those results.
 
 ## Managed identity boundary for renamed consumers
 
+The following paragraphs record the intermediate protection delivered by PR #4.
+The current managed-copy successor is described in the final section below.
+
 The existing [rename gate](scripts/renamed-consumer.ts) now refuses a source with
 `architecture/foundation/docs-consumer-integration.json` before creating or
 writing a disposable copy. An occupied path is sufficient, including an invalid
@@ -289,6 +294,9 @@ remote administration/enforcement remain separate completion steps.
 
 ## Native authority for portable renamed copies
 
+This section records the portable increment delivered by PR #6 and its original
+acceptance criteria. Its completed hosted baseline is recorded in BOOTSTRAP.md.
+
 PR #5 delivered the published correction at
 `e1493dd9aa41fd678daf0be7ca15e6a537cc3db5`. Its post-main
 [Node 24/26 native CI](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48931331227)
@@ -326,3 +334,46 @@ actual native managed Plan/Apply source snapshot, bounded exclusion of its
 repository-bound authority and evidence, and a real positive managed-copy proof
 are still required before enabling that separate route. Census, hosted managed
 admission and remote enforcement retain their own owners and evidence.
+
+## Managed source and permanent portable copies
+
+Central #602 actually delivered the `docs-2026-12-12-typescript-starter-v3` cohort
+qualification at `20ad08e28eefd7f737a5946d943accd8130f5890`. The existing native
+registry validator and repository selector confirmed the real Template ID before
+schema-4 input preparation. The bounded native Plan performed five managed writes
+through its exact reviewed digest; the subsequent check reported all five assets
+`exact-current`. Raw [native evidence](plans/managed-docs-2026-12-12/native-apply.json)
+records a fresh operation after executor restoration. Earlier outputs remain
+separate historical evidence, and historical scaffold outputs are unchanged.
+
+The new [copy source adapter](scripts/managed-copy-source.ts) uses public managed
+SDK ownership and canonical exports. It does not validate managed state itself or
+invent receipt authority. The existing finite process helper accepts an explicitly
+absolute controller executable. Actual Node 26.12.1 performs managed source checks;
+actual Node 24.22.3 or 26.12.1 performs the final portable consumer checks. A missing,
+wrong or non-observing controller fails closed. CI retains the real controller path
+before switching to its consumer matrix lane.
+
+The exact observed managed route and selected source binding leave only the copy.
+Native portable init creates three absent files and replaces its AGENTS block; the
+other 13 targets must remain current. Ordinary portable copies retain the two-create
+path delivered by PR #6. Source input, unselected architecture and historical
+records never enter blanket replacement. A genuine managed fixture must pass native
+inspection before a single damaged skill triggers its exact native diagnostic.
+The opaque read-only refusal still precedes controller selection. The portable
+custom-policy control now proves a fresh native 17-current baseline before mutation.
+
+`pnpm template:copy -- DESTINATION PROJECT_ID @scope/` retains a successful
+permanent project while `pnpm test:rename` uses the same implementation with a
+unique disposable identity. The persistent alias requires all three arguments
+before source preflight. Exclusive absent-directory creation, real source/parent
+path checks and bounded identity syntax precede copy writes. Both routes require
+native lock generation, online/offline frozen installation, native Docs Plan/Apply,
+source/runtime/Foundation checks and independent installed packages. Source-bound
+Central census and hosted admission remain separate prerequisites for remote PASS.
+
+Estimated custom change: 240–340 lines before implementation, plus native outputs
+and current guidance. Complexity: 5/10; expected reliability after qualification:
+8/10; initial confidence: 7/10. These are planning judgments, not measured reliability.
+The owning [bootstrap guide](BOOTSTRAP.md#starting-another-project) describes the
+executable persistent route and the real managed/portable authority boundary.

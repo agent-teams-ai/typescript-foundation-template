@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "command": "consumer.plan",
+  "outcome": "change-required",
+  "issues": [],
+  "plan": {
+    "schemaVersion": 1,
+    "cohortId": "docs-2026-12-12-typescript-starter-v3",
+    "repository": {
+      "provider": "github",
+      "id": "1493257728",
+      "nameWithOwner": "agent-teams-ai/typescript-foundation-template"
+    },
+    "planDigest": "sha256:778fa0234afd11f5994874094c2e69160de1a14c7f47b780e5827f53fd3b9c51",
+    "outcome": "change-required",
+    "assets": [
+      {
+        "id": "skill",
+        "path": ".agents/skills/docs-authoring/SKILL.md",
+        "ownership": "full-bytes",
+        "state": "absent",
+        "expectedDigest": "sha256:a86d8c9b990124f11b50b1c6703e1aeb5e3b981d51f7e8f5c163c4f5b987d7c5",
+        "action": "create"
+      },
+      {
+        "id": "caller-workflow",
+        "path": ".github/workflows/docs-protocol.yml",
+        "ownership": "full-bytes",
+        "state": "absent",
+        "expectedDigest": "sha256:7401cce43b79b48803212ff357bbacc0206dedc3a2d240bb78073b167a5a233e",
+        "action": "create"
+      },
+      {
+        "id": "agents-route",
+        "path": "AGENTS.md",
+        "ownership": "managed-block",
+        "state": "known-prior",
+        "currentDigest": "sha256:8c3fa6fe22f1a07816fc3c52d7c7834281f6e18fe334fa45ed895205f68f4a76",
+        "expectedDigest": "sha256:419a9f37d9357c2ceaf3c83c9ff16a0196d49cd37968b1562d68d865fc090b1b",
+        "action": "replace"
+      },
+      {
+        "id": "managed-state",
+        "path": "architecture/foundation/docs-protocol-managed-state.json",
+        "ownership": "full-bytes",
+        "state": "absent",
+        "expectedDigest": "sha256:6d3ef18c3430798077d78b27fc20f1d4e99d013e52bc06f4f1e6f9c09c03019d",
+        "action": "create"
+      },
+      {
+        "id": "package-manifest",
+        "path": "package.json",
+        "ownership": "partial-fields",
+        "state": "known-prior",
+        "currentDigest": "sha256:6ca4375ebf9fafba4ab7ef897d853ba2ba84a95323fc281fce59ab96f22593d4",
+        "expectedDigest": "sha256:d7f25dc192a01e14b3fe7b27da27da6aa304e2d71296dab4e37e4d52a61db8ec",
+        "action": "replace"
+      }
+    ],
+    "issues": []
+  }
+}

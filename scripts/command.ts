@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { join } from "node:path";
+import { isAbsolute, join } from "node:path";
 import { createProcessExecutor } from "node-or-bun";
 import { createNodeProcessAdapter } from "node-or-bun/node";
 import { fileURLToPath } from "node:url";
@@ -13,7 +13,9 @@ export async function runNode(
   args: readonly string[],
   cwd = repositoryRoot,
   acceptedCodes: readonly number[] = [0],
+  executable = process.execPath,
 ) {
+  assert.ok(isAbsolute(executable), "The selected Node executable must be absolute.");
   const cancellation = new AbortController();
   const cancel = () => {
     cancellation.abort();
@@ -22,7 +24,7 @@ export async function runNode(
   process.once("SIGTERM", cancel);
   try {
     const result = await executor.run({
-      command: process.execPath,
+      command: executable,
       args,
       cwd,
       signal: cancellation.signal,

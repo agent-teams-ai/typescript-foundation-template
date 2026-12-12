@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 2,
+  "scenarios": [
+    {
+      "id": "independent-template-adr",
+      "type": "adr",
+      "intent": {
+        "id": "ADR-9000",
+        "title": "Qualify an independent template copy",
+        "owner": "architecture",
+        "summary": "Exercise native documentation authoring and explicit ADR reachability in a disposable qualification consumer.",
+        "slug": "qualify-independent-template-copy"
+      },
+      "expected": {
+        "documentPath": "docs/decisions/9000-qualify-independent-template-copy.md",
+        "metadataStorage": "frontmatter",
+        "reachability": {
+          "state": "manual-required",
+          "indexPath": "docs/decisions/README.md",
+          "markdownLink": "[ADR-9000: Qualify an independent template copy](9000-qualify-independent-template-copy.md)"
+        },
+        "goldenDigest": "sha256:677294890d9981767eaea84521d3eea79abca00274a2563dd601064f13a8165b"
+      }
+    }
+  ]
+}

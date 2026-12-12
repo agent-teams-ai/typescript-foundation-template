@@ -23,6 +23,9 @@ importers:
       '@agent-teams/docs-protocol':
         specifier: 0.7.3
         version: 0.7.3
+      '@agent-teams/docs-protocol-agent-teams':
+        specifier: 0.11.2
+        version: 0.11.2
       '@agent-teams/engineering-foundation':
         specifier: 4.3.3
         version: 4.3.3
@@ -87,6 +90,11 @@ importers:
         version: link:../document-contracts
 
 packages:
+
+  '@agent-teams/docs-protocol-agent-teams@0.11.2':
+    resolution: {integrity: sha512-g93QL2s8dqdAE/Tm/9B2/aHmYQRiTZzX0XkuFnXW5C1fXHcvP3+jUhSjKqToklL9xXfw5HkaomceoIlLE0JH3w==}
+    engines: {node: ^24.18.0 || ^26.0.0, pnpm: '>=11.17.0 <12'}
+    hasBin: true
 
   '@agent-teams/docs-protocol@0.7.3':
     resolution: {integrity: sha512-Dyk3LwShC7kR6qWv5TnQ2DwSq6H31IdrsVNhwnvDh8+8JJcxs6dgjkOdtn2suZt6T1YKZ+nMRJxyxatNhl8lEA==}
@@ -1431,6 +1439,14 @@ packages:
     engines: {node: '>=10'}
 
 snapshots:
+
+  '@agent-teams/docs-protocol-agent-teams@0.11.2':
+    dependencies:
+      '@agent-teams/docs-protocol': 0.7.3
+      '@agent-teams/repository-mutation': 0.5.2
+      ajv: 8.20.0
+      jsonc-parser: 3.3.1
+      yaml: 2.9.0
 
   '@agent-teams/docs-protocol@0.7.3':
     dependencies:

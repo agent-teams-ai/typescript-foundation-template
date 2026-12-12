@@ -3,18 +3,23 @@ import { cp, mkdir, mkdtemp, readFile, rm, symlink, writeFile } from "node:fs/pr
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
+import { docsInfoV2, docsInitApply, docsInitPlan } from "@agent-teams/docs-protocol";
 import { repositoryRoot, runNode } from "../../scripts/command.ts";
 
 async function copyRenameEntrypoint(root: string): Promise<void> {
   await mkdir(join(root, "scripts"));
   for (const path of [
-    "package.json",
     "scripts/renamed-consumer.ts",
+    "scripts/managed-copy-source.ts",
     "scripts/copy-consumer.ts",
     "scripts/command.ts",
   ]) {
     await cp(join(repositoryRoot, path), join(root, path));
   }
+  await writeFile(
+    join(root, "package.json"),
+    '{"name":"template-rename-guard","private":true,"type":"module"}\n',
+  );
   await symlink(join(repositoryRoot, "node_modules"), join(root, "node_modules"), "junction");
 }
 
@@ -41,7 +46,7 @@ await test("managed Docs source refuses rename before filesystem mutation", asyn
     );
     assert.match(
       result.stderr,
-      /Managed Docs source requires a qualified native managed-to-portable copy route before rename\./u,
+      /Managed Docs source requires a valid schema-4 native integration profile before rename\./u,
     );
     assert.doesNotMatch(result.stderr, /ERR_ACCESS_DENIED/u);
     assert.equal(await readFile(profile, "utf8"), profileBytes);
@@ -55,9 +60,25 @@ await test("unreviewed portable Docs authority refuses rename before filesystem 
   const root = await mkdtemp(join(tmpdir(), "starter-portable-rename-guard-"));
   try {
     await copyRenameEntrypoint(root);
-    for (const path of ["AGENTS.md", "docs.config.yaml", ".agents", ".docs-protocol", "docs"]) {
-      await cp(join(repositoryRoot, path), join(root, path), { recursive: true });
-    }
+    const input = {
+      consumerRoot: root,
+      projectId: "portable-rename-guard",
+      ownerId: "architecture",
+    };
+    const initial = await docsInitPlan(input);
+    assert.equal(initial.writeState, "preview");
+    assert.deepEqual(initial.issues, []);
+    const applied = await docsInitApply({ ...input, expectedPlanDigest: initial.planDigest });
+    assert.ok("receiptOutcome" in applied && applied.receiptOutcome === "applied");
+    const info = await docsInfoV2({ consumerRoot: root, profilePath: "docs.config.yaml" });
+    assert.equal(info.exitCode, 0);
+    assert.equal(info.envelope.outcome, "success");
+    assert.deepEqual(info.envelope.diagnostics, []);
+    const baseline = await docsInitPlan(input);
+    assert.equal(baseline.writeState, "current");
+    assert.equal(baseline.files.length, 17);
+    assert.ok(baseline.files.every((file) => file.writeState === "current"));
+    assert.deepEqual(baseline.issues, []);
     const profile = join(root, ".docs-protocol/document-authoring.yaml");
     const originalProfile = await readFile(profile, "utf8");
     // A valid custom exclusion must not be silently discarded by fresh init.

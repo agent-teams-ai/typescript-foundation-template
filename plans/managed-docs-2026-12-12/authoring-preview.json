@@ -1,0 +1,47 @@
+{
+  "exitCode": 0,
+  "envelope": {
+    "schemaVersion": 2,
+    "protocol": {
+      "id": "agent-teams.docs-protocol",
+      "version": 1
+    },
+    "command": "docs.new",
+    "outcome": "success",
+    "diagnostics": [],
+    "result": {
+      "kind": "new",
+      "reservation": "none",
+      "writeState": "preview",
+      "documentPath": "docs/decisions/9000-qualify-independent-template-copy.md",
+      "planDigest": "sha256:451af165cdec959c01460d085fbb536e1ba96892bdbbf398dc3fb6147573ed55",
+      "compiled": {
+        "schemaVersion": 1,
+        "document": {
+          "content": "---\nid: ADR-9000\ntype: adr\nstatus: proposed\nowner: architecture\nsummary: Exercise native documentation authoring and explicit ADR reachability in a disposable qualification consumer.\n---\n\n# ADR-9000: Qualify an independent template copy\n\n## Context\n\nREPLACE_ME\n\n## Decision\n\nREPLACE_ME\n\n## Consequences\n\nREPLACE_ME\n",
+          "digest": "sha256:677294890d9981767eaea84521d3eea79abca00274a2563dd601064f13a8165b",
+          "mediaType": "text/markdown; charset=utf-8",
+          "size": 315
+        },
+        "frontmatter": "id: ADR-9000\ntype: adr\nstatus: proposed\nowner: architecture\nsummary: Exercise native documentation authoring and explicit ADR reachability in a disposable qualification consumer.",
+        "metadata": {
+          "id": "ADR-9000",
+          "type": "adr",
+          "status": "proposed",
+          "owner": "architecture",
+          "summary": "Exercise native documentation authoring and explicit ADR reachability in a disposable qualification consumer."
+        },
+        "relations": {
+          "blockedBy": [],
+          "related": []
+        },
+        "anchors": []
+      },
+      "reachability": {
+        "state": "manual-required",
+        "indexPath": "docs/decisions/README.md",
+        "markdownLink": "[ADR-9000: Qualify an independent template copy](9000-qualify-independent-template-copy.md)"
+      }
+    }
+  }
+}
