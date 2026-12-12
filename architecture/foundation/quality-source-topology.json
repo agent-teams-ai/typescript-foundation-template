@@ -20,21 +20,15 @@
   ],
   "excludedRoots": [
     ".qualification",
-    "packages/document-contracts/.foundation-retired-evidence-",
     "packages/document-contracts/dist",
-    "packages/document-contracts/src/.foundation-retired-evidence-",
-    "packages/document-gm/.foundation-retired-evidence-",
     "packages/document-gm/dist",
-    "packages/document-gm/src/.foundation-retired-evidence-",
-    "packages/document/.foundation-retired-evidence-",
-    "packages/document/dist",
-    "packages/document/src/.foundation-retired-evidence-"
+    "packages/document/dist"
   ],
   "toolingFiles": [],
   "derivedFrom": [
     {
       "path": "architecture/feature-module-standard.json",
-      "sha256": "9230138f0c01cceba38a406253bc56681098512073df6f41ef1edeaae0046240"
+      "sha256": "ab80a293818aa0cf9d705bf1cb1a20210a547372883de5db819700ed54b8d470"
     },
     {
       "path": "architecture/foundation/quality-source-coverage.yaml",

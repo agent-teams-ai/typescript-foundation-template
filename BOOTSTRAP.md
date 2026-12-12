@@ -84,12 +84,20 @@ admission. They come from the existing Central owners at
 `28c6ba8a15cb0703eb57549202c7bf18b974afb3`: the exact
 `renderRepositoryAdmissionCaller` literal and the identity caller fixture.
 Both callers were rendered by their existing native CLI owners after the
-workspace was restored. The initial native inspector refused three module
-source/exclusion overlaps involving the declared Foundation private evidence
-paths. Resolve that contract mismatch through its existing owners before
-accepting this configuration; the hosted inspector must also pass on the actual
-source. It never executes consumer code or grants Docs admission. The complete
-native consumer CI remains a separate gate.
+workspace was restored. The initial local and
+[hosted inspection](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48906440472)
+refused three module source/exclusion overlaps. This source removes six blanket
+private-evidence directory exclusions and regenerates the quality topology with
+the installed FMS projector. Foundation already recognizes only its verified
+canonical hardlink duplicates through the published Repository Mutation owner;
+unrecognized files remain visible to source coverage. No recovery evidence is
+removed and the Central guard is unchanged.
+
+The same native inspector now reports `configured_not_qualified`, with no issues
+and 28 inspected paths. That is a source-configuration result. The hosted inspector
+must also pass on the actual final source; the complete native consumer CI remains
+a separate gate. The inert inspector never executes consumer code or grants Docs
+admission.
 
 After the identity caller is on the real default branch, run the current
 Central owner's existing dry-run and then its reviewed, expected-head Apply:
