@@ -32,8 +32,8 @@ or remote enforcement.
 | --- | --- | --- |
 | Repository creation | Read the actual numeric repository ID, full name, organization ownership, default branch, visibility, template flag and first source head | Repository created: ID `1493257728`, public, `main`; template flag remains false |
 | Central inventory | Register a source-bound record with that actual ID through the existing registration owner | Pending; a `pending_classification` supplement does not admit a Docs consumer |
-| Engineering admission | Render `.github/workflows/repository-admission.yml` with `node scripts/check-repository-admission.ts render QUALIFIED_PROTECTED_MAIN_SHA`; run the Central inert inspector against this source | Current tuple admission delivered by Central #594; template caller/inspection and the later scaffold-patch tuple remain pending; inspector success means `configured_not_qualified` |
-| Commit identity | Render `.github/workflows/commit-author-identity.yml` through the existing identity onboarding command at `77a0f46cbfc7688cbabbe12ee819e50ba6f64234` | Pending canonical installation, actual PR execution and owner setup/readback |
+| Engineering admission | Render `.github/workflows/repository-admission.yml` with `node scripts/check-repository-admission.ts render QUALIFIED_PROTECTED_MAIN_SHA`; run the Central inert inspector against this source | Canonical caller is included in this source at installed Central `28c6ba8a15cb0703eb57549202c7bf18b974afb3`; its hosted inspection must pass as `configured_not_qualified`. The later scaffold-patch tuple remains separate |
+| Commit identity | Render `.github/workflows/commit-author-identity.yml` through the existing identity onboarding command at `77a0f46cbfc7688cbabbe12ee819e50ba6f64234` | Canonical caller is included at the retained trusted `77a0f46cbfc7688cbabbe12ee819e50ba6f64234` implementation; live owner setup/readback and a real later PR execution remain pending |
 | Ordinary Docs registration | Existing Central Docs policy binds the real ID/name, active organization ownership, `docs_role: consumer`, `protocol_required: true`, admitted status and profile `docs.config.yaml` | Pending first repository admission; no copied managed record or invented receipt |
 | Ordinary Docs caller | Render `.github/workflows/docs-protocol.yml` with `node scripts/verify-docs-consumer-gate.mjs render-portable-caller RESULTING_PROTECTED_MAIN_SHA` | Controller successor delivered; this repository still needs its first managed admission before ordinary caller installation |
 | Native CI | Unconditional Ubuntu jobs execute the complete `pnpm check` on the two configured Node versions | Both lanes passed at `e8ba7c467393bb93a85296a81460da35e98c686b`; see the [qualification record](#qualification-record) |
@@ -76,6 +76,35 @@ and required-check enforcement. A green local check, an installed workflow or a
 successful static inspector establishes none of those remote facts by itself.
 Do not copy template repository IDs, authority records or historical receipts into
 a new project's registration.
+
+### Independent engineering and identity setup
+
+The two canonical callers can be installed before the first managed Docs
+admission. They come from the existing Central owners at
+`28c6ba8a15cb0703eb57549202c7bf18b974afb3`: the exact
+`renderRepositoryAdmissionCaller` literal and the identity caller fixture.
+Both callers were rendered by their existing native CLI owners after the
+workspace was restored. The initial native inspector refused three module
+source/exclusion overlaps involving the declared Foundation private evidence
+paths. Resolve that contract mismatch through its existing owners before
+accepting this configuration; the hosted inspector must also pass on the actual
+source. It never executes consumer code or grants Docs admission. The complete
+native consumer CI remains a separate gate.
+
+After the identity caller is on the real default branch, run the current
+Central owner's existing dry-run and then its reviewed, expected-head Apply:
+
+```sh
+node scripts/onboard-commit-author-identity.mjs --repo agent-teams-ai/typescript-foundation-template
+node scripts/onboard-commit-author-identity.mjs --repo agent-teams-ai/typescript-foundation-template --expected-head ACTUAL_REVIEWED_DEFAULT_HEAD --apply
+```
+
+Use an authorized GitHub session with the current owner script and its current
+policy/template/workflow images. The expected head is an observed value, not the
+placeholder above. Preserve all unrelated rules. Caller installation alone is
+not a protection or live-qualification result; its first bootstrap PR cannot
+prove a `pull_request_target` workflow absent from that PR's default branch.
+Observe a real later PR and the actual required context/app separately.
 
 ### First Docs admission
 

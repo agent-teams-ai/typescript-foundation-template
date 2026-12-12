@@ -175,3 +175,20 @@ flag and required-check enforcement still need actual provider readback; a
 complete Central census and new managed Cohort qualification remain prerequisites
 for first admission. No copied receipt, preparation input or green source check
 substitutes for those results.
+
+## Independent caller setup
+
+Add the exact existing Central engineering and commit-identity callers before
+managed Docs onboarding. Their source owners are unchanged; the engineering
+workflow's real inert inspector and both full native Node lanes are the
+acceptance checks for this configuration. Both native caller renderers were executed with the reviewed Central tooling.
+The first inert inspection returned three module-source/exclusion issues for
+Foundation private evidence paths. Keep that observed failure until the owning
+configuration/contract is corrected and the same native inspector passes; do not
+remove source coverage or recovery evidence to force acceptance.
+
+The identity caller retains its qualified implementation pin. Its existing
+owner-admin dry-run/expected-head Apply, first later PR result and remote rule
+observation remain pending. Engineering inspection can only report
+`configured_not_qualified`; it does not create registration, a managed Cohort,
+consumer receipts, a template flag or required-check enforcement.
