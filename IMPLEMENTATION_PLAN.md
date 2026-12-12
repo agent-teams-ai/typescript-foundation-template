@@ -2,11 +2,11 @@
 
 Status: template setting enabled and canonical bootstrap callers installed on
 `main`; complete post-merge Node 24/26 qualification and engineering inspection
-passed for `6b38737eff2e399665a5f7b60ac0938f4c2c866a`. The identity verifier
-also passed on final PR #4 head. This source adopts the published Foundation/FMS
-scaffold corrections with fresh public bootstrap receipts and a complete local
-native check. Final-source hosted delivery, managed onboarding and remote owner
-administration/enforcement remain separate pending gates.
+passed for `e1493dd9aa41fd678daf0be7ca15e6a537cc3db5`, including the published
+Foundation/FMS scaffold correction. The identity verifier also passed on the
+reviewed PR source. The portable-copy increment below requires its own final
+hosted source binding. Managed onboarding and remote owner administration and
+enforcement remain separate pending gates.
 Owner request: 11 December 2026.
 
 ## Scope
@@ -286,3 +286,43 @@ that actual qualified revision. The identity caller remains at its retained
 trusted implementation. The final source's hosted Node 24/26 and engineering
 checks, first managed cohort/census/admission, managed-copy transition and actual
 remote administration/enforcement remain separate completion steps.
+
+## Native authority for portable renamed copies
+
+PR #5 delivered the published correction at
+`e1493dd9aa41fd678daf0be7ca15e6a537cc3db5`. Its post-main
+[Node 24/26 native CI](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48931331227)
+passed all 13 runtime tests, five Foundation capabilities, three packed consumers,
+four rejecting controls and a unique renamed consumer in each lane.
+[Engineering inspection](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48931331478)
+reported `configured_not_qualified` with zero issues. CodeQL also passed.
+The provider still reported the default branch as unprotected; source checks do
+not establish required-check enforcement.
+
+The next bounded increment uses the public Docs Protocol 0.7.3 SDK in the
+existing [rename journey](scripts/renamed-consumer.ts). Before copying, native
+info and init preview verify the source authority. The consumer-owned ADR index
+is the only permitted difference from the native baseline. An unknown profile
+change refuses before any destination mutation, as the maintained read-only
+regression proves using a valid custom archive exclusion.
+The existing development tools boundary declares the public Docs SDK dependency.
+
+The fresh copy omits only the old authoring profile and ADR index. Native init
+reviews all 17 fixed targets, permits exactly those two create-only writes and
+applies the exact reviewed digest under the copy's unique project identity.
+The actual native Plan and applied receipt are emitted by the qualification.
+After Apply, the exact source ADR index bytes restore consumer-owned explicit
+reachability; native journals, receipts and state never enter that edit.
+The four selected architecture rewrites and native topology owner are unchanged.
+
+Estimated delta: 100–150 implementation lines, 35–60 regression lines and a short
+owning-plan update. Complexity: 4/10; expected reliability: 8/10; confidence: 8/10.
+These planning judgments cover the portable-source increment only. Its acceptance
+requires both read-only refusing controls and the complete native renamed-consumer
+journey, followed by final-source hosted qualification.
+
+The existing managed-input guard stays in place. A genuinely qualified cohort,
+actual native managed Plan/Apply source snapshot, bounded exclusion of its
+repository-bound authority and evidence, and a real positive managed-copy proof
+are still required before enabling that separate route. Census, hosted managed
+admission and remote enforcement retain their own owners and evidence.
