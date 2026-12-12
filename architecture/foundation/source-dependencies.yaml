@@ -64,7 +64,7 @@ boundaries:
   - id: repository.tools
     dependencyMode: development
     roots: [scripts]
-    entrypoints: [scripts/command.ts]
+    entrypoints: [scripts/command.ts, scripts/copy-consumer.ts]
     allow:
       boundaries: []
       packages: ["@agent-teams/docs-protocol", "@agent-teams/docs-protocol-agent-teams", "@agent-teams/feature-module-standard", node-or-bun]

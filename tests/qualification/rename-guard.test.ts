@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
-import { cp, mkdir, mkdtemp, readFile, rm, symlink, writeFile } from "node:fs/promises";
+import { cp, lstat, mkdir, mkdtemp, readFile, rm, symlink, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
 import { docsInfoV2, docsInitApply, docsInitPlan } from "@agent-teams/docs-protocol";
-import { repositoryRoot, runNode } from "../../scripts/command.ts";
+import { repositoryRoot, runGit, runNode } from "../../scripts/command.ts";
 
 async function copyRenameEntrypoint(root: string): Promise<void> {
   await mkdir(join(root, "scripts"));
@@ -100,6 +100,54 @@ await test("unreviewed portable Docs authority refuses rename before filesystem 
     assert.doesNotMatch(result.stderr, /ERR_ACCESS_DENIED/u);
     assert.equal(await readFile(profile, "utf8"), profileBytes);
     assert.deepEqual(await readFile(index), indexBytes);
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
+
+await test("permanent CLI refuses untracked inputs before destination writes", async () => {
+  const root = await mkdtemp(join(tmpdir(), "starter-permanent-copy-guard-"));
+  const source = join(root, "source");
+  const destination = join(root, "destination");
+  try {
+    await mkdir(source);
+    await copyRenameEntrypoint(source);
+    const input = {
+      consumerRoot: source,
+      projectId: "portable-copy-guard",
+      ownerId: "architecture",
+    };
+    const plan = await docsInitPlan(input);
+    const applied = await docsInitApply({ ...input, expectedPlanDigest: plan.planDigest });
+    assert.ok("receiptOutcome" in applied && applied.receiptOutcome === "applied");
+    await writeFile(join(source, ".gitignore"), "node_modules\n");
+    await runGit(["init"], source);
+    await runGit(["add", "--", "."], source);
+    await writeFile(join(source, "local-note.txt"), "inert untracked marker\n");
+    const index = await readFile(join(source, ".git/index"));
+
+    const result = await runNode(
+      [
+        "--permission",
+        "--allow-fs-read=*",
+        "--allow-child-process",
+        join(source, "scripts/renamed-consumer.ts"),
+        "--persistent",
+        destination,
+        "portable-copy-guard",
+        "@guard/",
+      ],
+      source,
+      [1],
+    );
+    assert.match(result.stderr, /Permanent copies require no nonignored untracked files/u);
+    assert.doesNotMatch(result.stderr, /ERR_ACCESS_DENIED/u);
+    await assert.rejects(lstat(destination), { code: "ENOENT" });
+    assert.deepEqual(await readFile(join(source, ".git/index")), index);
+    assert.equal(
+      await readFile(join(source, "local-note.txt"), "utf8"),
+      "inert untracked marker\n",
+    );
   } finally {
     await rm(root, { recursive: true, force: true });
   }

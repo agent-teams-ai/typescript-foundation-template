@@ -25,10 +25,14 @@ maintenance. Read [AGENTS.md](AGENTS.md) for the agent workflow and
 
 The root manifest owns the exact package manager and development tools; the
 workspace catalog owns the selected GM peer versions. Use the pinned Node version
-in `.node-version` or the other qualified CI matrix entry.
+in `.node-version` or the other qualified CI matrix entry. For the managed source,
+start on Node 26.12.1 on Linux x64; the Node 24 consumer option is described below.
+If the pinned pnpm is not already installed, install it using npm from that Node
+installation. [Corepack is no longer bundled with Node 25 and newer](https://nodejs.org/download/release/v25.8.0/docs/api/corepack.html).
 
 ```sh
-corepack enable
+npm install --global --ignore-scripts pnpm@11.28.10
+pnpm --version
 pnpm install --frozen-lockfile --ignore-scripts --config.engine-strict=true --strict-peer-dependencies
 pnpm check
 pnpm demo memory 0 "First document"
@@ -51,8 +55,12 @@ pnpm template:copy -- /absolute/existing-parent/my-project my-project @my-org/
 
 The command validates the source, initializes the copy's own portable Docs identity,
 regenerates its native lock and executes its source checks and independently
-installed consumers. It retains the successful directory. `pnpm test:rename`
-executes that path with a unique temporary identity and removes its directory.
+installed consumers. It retains the successful directory. A Git source exports
+tracked working-tree files and refuses non-ignored untracked inputs; commit or
+stage maintained additions and remove unrelated local inputs before copying.
+`pnpm test:rename` executes that path with a unique temporary identity, also checks
+damaged managed assets and removes its directory. Permanent creation retains the
+positive validation without running that deliberately damaged fixture.
 Read [Starting another project](BOOTSTRAP.md#starting-another-project) for the
 GitHub template workflow, destination rules and registration of your own repository.
 
@@ -62,7 +70,6 @@ When running this managed source on Node 24, set `TEMPLATE_DOCS_NODE26_EXECUTABL
 to an existing absolute Node 26.12.1 binary. CI installs both roles explicitly.
 A missing or wrong controller fails before the destination is created. A portable
 copy has no managed source binding and needs only its selected consumer runtime.
-
 
 ## A small feature with three independent consumers
 

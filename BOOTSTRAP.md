@@ -5,6 +5,20 @@ This repository is the maintained TypeScript consumer example for
 Its package manifests and native lock own the exact installed versions. Current
 guidance uses owner links; executed evidence binds immutable source and artifacts.
 
+## Choose your next step
+
+| Your task | Maintained route |
+| --- | --- |
+| Run the starter for the first time | [README setup](README.md#start-here): Node 26.12.1 on Linux x64 and exact pnpm 11.28.10; no bundled Corepack assumption |
+| Create a permanent project | [Starting another project](#starting-another-project): clean source, separate destination, native identity and checks, then attach the new repository's history |
+| Update shared tools or the example | [Maintaining the template](#maintaining-the-template): released versions, owner qualification and fresh installed consumers |
+| Finish this template's organization onboarding | [Hosted setup](#hosted-setup-and-pending-authority) and [first managed Docs admission](#first-managed-docs-adoption-and-hosted-admission) |
+
+The source and consumer checks are usable while organization onboarding is
+pending. Local success does not establish remote managed admission or required
+check enforcement. The sections below preserve those separate current gates and
+their historical execution evidence.
+
 ## Identity and profile
 
 - Repository: `agent-teams-ai/typescript-foundation-template` (GitHub ID `1493257728`).
@@ -219,6 +233,17 @@ necessary before admitted status. Local Plan/Apply and a green copy do not grant
 that status. The ordinary hosted caller remains fail-closed while those inputs
 are absent; no synthetic enrollment, receipt or observation substitutes for them.
 
+[Central #604](https://github.com/agent-teams-ai/.github/pull/604) delivered and
+qualified the native three-file handoff repair at
+`74e90272262a35db1504333e5b1f24092a4d0157`. Its later
+[scheduled inventory observation](https://github.com/agent-teams-ai/.github/actions/runs/48959199892)
+still could not prove complete private-repository visibility and emitted no
+census. The separate [full-fleet audit](https://github.com/agent-teams-ai/.github/actions/runs/48874072639)
+also found an ordinary-push identity mismatch: Agent Runtime's later nightly
+Docs checks share the canonical push contexts. The correction belongs to that
+caller's owner under Runtime's current explicit development pause. Neither
+source repair nor local template checks close these actual hosted prerequisites.
+
 ## Architecture and applicability
 
 The example's contract package is independently installable without the feature.
@@ -251,7 +276,8 @@ resource ownership explicit before a public or durable boundary is introduced.
 Use a clean checkout of the maintained template, or a clean clone of the repository
 created by GitHub's **Use this template**, as the source. Keep its original managed
 binding intact while the native owner validates it. Install the exact pinned tools,
-then create a separate persistent portable project:
+using [README setup](README.md#start-here) if pnpm is absent, then create a separate
+persistent portable project:
 
 ```sh
 pnpm install --frozen-lockfile --ignore-scripts --config.engine-strict=true --strict-peer-dependencies
@@ -276,6 +302,20 @@ all their checks succeed. On failure, the command removes only its own exclusive
 created destination; it never removes an existing user entry. Source files and
 native historical evidence remain in the source checkout.
 
+For a Git source, the permanent command selects tracked files using Git and reads
+their current working-tree contents. A tracked file stays selected when it matches
+a later ignore rule. Ignored untracked files are excluded; other untracked inputs
+cause a refusal so unrelated local files cannot silently enter the new project.
+Commit or stage maintained additions, or remove unrelated files, before retrying.
+Disposable `test:rename` also includes new non-ignored development files. Native
+temporary directories and `.docs-protocol/cache` are excluded in either mode.
+
+A generated portable directory can itself be copied without first initializing
+Git. That route copies the supplied directory with the same native temporary
+exclusions; it has no index from which to distinguish other local files. Use a
+clean generated directory, or initialize Git and stage its maintained source
+before adding local configuration. Neither mode modifies the source.
+
 The command verifies actual native managed ownership before any destination write.
 It excludes only the selected repository binding, active managed profile, managed
 state, qualification contract, caller and managed skill, plus private transaction
@@ -288,6 +328,9 @@ An ordinary portable source takes the same route with two absent init targets.
 Unknown managed assets, opaque bindings and custom portable policy changes refuse
 instead of being silently discarded. Other architecture records and historical
 plans are preserved byte for byte, with their original identities.
+The deliberately damaged managed-asset fixture belongs to `test:rename`; permanent
+creation performs the same positive source and consumer validation without running
+that injected refusal scenario.
 
 The successful directory contains its own package scope, project identity, native
 lock, initialized portable Docs authority and tested source. It contains no Git

@@ -8,14 +8,14 @@ import { fileURLToPath } from "node:url";
 export const repositoryRoot = fileURLToPath(new URL("..", import.meta.url));
 const executor = createProcessExecutor(createNodeProcessAdapter());
 
-/** Finite qualification commands use the shared explicit Node execution adapter. */
-export async function runNode(
+/** Finite qualification commands share cancellation and bounded native execution. */
+async function runCommand(
+  executable: string,
   args: readonly string[],
-  cwd = repositoryRoot,
-  acceptedCodes: readonly number[] = [0],
-  executable = process.execPath,
+  cwd: string,
+  acceptedCodes: readonly number[],
+  name: "Node" | "Git",
 ) {
-  assert.ok(isAbsolute(executable), "The selected Node executable must be absolute.");
   const cancellation = new AbortController();
   const cancel = () => {
     cancellation.abort();
@@ -34,7 +34,7 @@ export async function runNode(
     });
     if (result.exitCode === null || !acceptedCodes.includes(result.exitCode)) {
       throw new Error(
-        `Node command failed (${String(result.exitCode)}): ${result.stderr}\n${result.stdout}`,
+        `${name} command failed (${String(result.exitCode)}): ${result.stderr}\n${result.stdout}`,
       );
     }
     return result;
@@ -42,6 +42,20 @@ export async function runNode(
     process.removeListener("SIGINT", cancel);
     process.removeListener("SIGTERM", cancel);
   }
+}
+
+export async function runNode(
+  args: readonly string[],
+  cwd = repositoryRoot,
+  acceptedCodes: readonly number[] = [0],
+  executable = process.execPath,
+) {
+  assert.ok(isAbsolute(executable), "The selected Node executable must be absolute.");
+  return runCommand(executable, args, cwd, acceptedCodes, "Node");
+}
+
+export async function runGit(args: readonly string[], cwd = repositoryRoot) {
+  return runCommand("git", args, cwd, [0], "Git");
 }
 
 export async function runPnpm(args: readonly string[], cwd = repositoryRoot) {

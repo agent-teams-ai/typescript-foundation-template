@@ -8,7 +8,73 @@ qualified managed Docs cohort and reuses native ownership for both disposable
 and persistent portable copies. Its final source requires its own hosted checks.
 Central census, first hosted managed admission and remote enforcement remain
 separate owner gates.
-Owner request: 11 December 2026.
+Owner requests: 11 December 2026; readiness and maintenance review on 12 December 2026.
+
+## Current readiness correction — 12 December 2026
+
+The new review checks first use, copy boundaries, released tool provenance,
+maintenance and actual hosted authority independently. All selected own tools are
+still their latest published stable versions: Foundation 4.3.3, FMS 0.4.16, Docs
+0.7.3, managed adapter 0.11.2, Stack 0.6.0, node-or-bun 0.3.0, GM core/assembly
+0.8.0 and Resources 0.2.3. Foundation/FMS provenance points to producer main
+`c7253c803529f57aef94c259cdbcaefd75fe1b79`; the other adopted package APIs have
+not changed since publication. Retain the qualified Node 26.12.1 controller,
+Node 24.22.3 consumer and pnpm 11.28.10 tuple. A newer unrelated upstream tag
+does not replace an exact qualified closure.
+
+Bounded implementation in the existing PR #7:
+
+1. Make cold setup executable with an explicit pinned pnpm installation. Node 26
+   does not bundle Corepack. Put the first-project and maintenance navigation
+   before historical administration records; repair the stale admission anchor.
+2. Select Git source files with Git's own index and ignore handling. Copy current
+   working-tree bytes, retain tracked files even if a later ignore rule matches,
+   and reject non-ignored untracked inputs for a permanent copy. Disposable
+   development qualification still includes new non-ignored source files.
+   Git selection follows the existing read-only native ownership guards and
+   precedes destination creation. Git errors must not select the directory
+   fallback; a worktree's `.git` metadata file still selects the Git route.
+   Preserve the existing portable-to-portable directory route without Git;
+   document that its clean source directory is the caller's responsibility.
+   Exclude the existing native temporary directories and Docs cache in both
+   routes. Do not add a secret-name denylist, source manifest or ignore parser.
+3. Keep actual managed source validation and every positive consumer gate in
+   both modes. Run the deliberately damaged managed-asset fixture only in
+   disposable qualification, not while creating a user's permanent project.
+4. Verify real filesystem selection with inert local fixtures, rejected output
+   and source preservation. Run the complete native gate on physical Node
+   26.12.1 and 24.22.3, and exercise retained managed-to-portable followed by
+   portable-to-portable copying. Hosted results must bind the final PR source.
+
+Estimated handwritten production change: 60–100 LOC; focused regression tests:
+50–90 LOC; current guidance: 50–100 LOC. Complexity: 4/10; expected reliability
+after qualification: 8/10; confidence: 8/10. These are planning judgments.
+Review rounds cover native ownership/toolchain, Git/file boundaries and final
+source plus actual qualification. The integration owner edits shared guidance
+and publishes; the copy implementation has one owner. No package or lock update
+is required for these fixes.
+
+The first two independent plan reviews accepted this scope with explicit checks
+for tracked-but-now-ignored inputs, worktree metadata files, refusal before
+destination creation, and preservation of the native ownership diagnostic before
+Git commands. The final review must inspect implementation and executed results;
+this plan review alone is not delivery approval.
+
+Keep the existing two complete CI lanes and check names. The latest completed
+PR run used 190 runner seconds across both jobs; this correction does not justify
+a new change-selector framework. Existing conditional workflow/event ownership
+and final required-check semantics remain unchanged.
+
+Delivery also requires the existing genuine Central census, first hosted Docs
+admission and additive remote protection readback. Central #604 supplied the
+native three-file inventory handoff repair; it did not produce a census. The
+latest scheduled observer still cannot prove complete private-repository
+visibility. A separate full-fleet audit selects a later Agent Runtime nightly
+Docs run with the same job prefix as its canonical push. Its minimal correction
+belongs to Runtime's nightly caller and existing contract tests; Runtime's
+explicit owner pause currently prevents applying it. Neither observation is
+reclassified as a template source failure or bypassed by changing an authority
+record. Resolve those actual owner gates before declaring complete onboarding.
 
 ## Scope
 
@@ -133,7 +199,7 @@ The released correction now has its own
 The final adopted source still requires its hosted delivery checks. The hosted
 setup matrix owns the separate real repository,
 GitHub template flag, registration, canonical callers and enforcement. Its
-[first Docs admission section](BOOTSTRAP.md#first-docs-admission) records the
+[first Docs admission section](BOOTSTRAP.md#first-managed-docs-adoption-and-hosted-admission) records the
 existing managed generation-3 route and the still-unimplemented portable-first
 alternative. The existing managed route is selected; its new qualification
 remains pending.

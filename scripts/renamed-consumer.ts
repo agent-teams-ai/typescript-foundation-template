@@ -15,7 +15,7 @@ import {
 import { tmpdir } from "node:os";
 import { basename, dirname, isAbsolute, join, relative, sep } from "node:path";
 import { docsInfoV2, docsInitApply, docsInitPlan } from "@agent-teams/docs-protocol";
-import { copyConsumer } from "./copy-consumer.ts";
+import { prepareConsumerCopy } from "./copy-consumer.ts";
 import { qualifyConsumerInstall, repositoryRoot, runNode, runPnpm } from "./command.ts";
 import { inspectManagedCopySource } from "./managed-copy-source.ts";
 
@@ -104,9 +104,11 @@ if (destination !== undefined) {
   );
 }
 
+const copyConsumer = await prepareConsumerCopy(persistent);
+
 // This is a real managed fixture checked by the same public owner before one
 // damaged asset. A controller/runtime failure cannot satisfy the negative test.
-if (managedSource !== undefined) {
+if (!persistent && managedSource !== undefined) {
   const fixture = await mkdtemp(join(tmpdir(), "managed-copy-refusal-"));
   try {
     await copyConsumer(fixture);
