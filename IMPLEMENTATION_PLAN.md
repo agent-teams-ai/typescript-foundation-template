@@ -2,9 +2,11 @@
 
 Status: template setting enabled and canonical bootstrap callers installed on
 `main`; complete post-merge Node 24/26 qualification and engineering inspection
-passed for `bc9feab857e1f03baff316695ae4f3010920080e`. Publication/adoption of
-the Foundation/FMS scaffold corrections, managed onboarding and remote owner
-administration/enforcement remain pending.
+passed for `6b38737eff2e399665a5f7b60ac0938f4c2c866a`. The identity verifier
+also passed on final PR #4 head. This source adopts the published Foundation/FMS
+scaffold corrections with fresh public bootstrap receipts and a complete local
+native check. Final-source hosted delivery, managed onboarding and remote owner
+administration/enforcement remain separate pending gates.
 Owner request: 11 December 2026.
 
 ## Scope
@@ -75,11 +77,12 @@ portable source files until their native managed transition is reviewed and appl
 ## Evidence
 
 The first clean consumer exposed a repeated-PID terminal-evidence collision in
-Foundation 4.3.2. Its failed state is retained separately, unchanged. This fresh
-consumer uses the reviewed Foundation source candidate for native scaffolding.
-Source qualification does not qualify the published 4.3.2 artifact: the completed
-template must adopt the released correction and pass a new public frozen-install
-lane before it is fully qualified. No native journal recovery is bypassed.
+Foundation 4.3.2. Its failed state is retained separately, unchanged. The original
+successful bootstrap used the reviewed source candidate; those receipts did not
+qualify the published 4.3.2 artifact. The new
+[public correction qualification](#published-scaffold-correction-adoption) below
+uses actual released artifacts and fresh native operations. No native journal
+recovery is bypassed.
 
 Record actual source/artifact identity and commands only after they execute.
 Queued, cancelled, skipped, missing or failed work is never PASS. Historical
@@ -123,11 +126,10 @@ The final renamed consumer used project
 qualification identities, not repository registrations or new runtime contracts.
 The rename route generates another identity on every execution.
 
-The remaining release gate must adopt the actual published Foundation scaffold
-correction and its associated FMS patch, refresh the exact admitted cohort and
-native lock, execute fresh native scaffold Plan/Apply operations in a clean
-consumer, and repeat the frozen full route. No future version number or hosted
-success is presumed. The hosted setup matrix owns the separate real repository,
+The released correction now has its own
+[public bootstrap and complete native qualification](#published-scaffold-correction-adoption).
+The final adopted source still requires its hosted delivery checks. The hosted
+setup matrix owns the separate real repository,
 GitHub template flag, registration, canonical callers and enforcement. Its
 [first Docs admission section](BOOTSTRAP.md#first-docs-admission) records the
 existing managed generation-3 route and the still-unimplemented portable-first
@@ -165,16 +167,17 @@ project journey in each lane. The failed initial run above remains historical.
 
 Central #594 and #598 are merged, with protected main
 `28c6ba8a15cb0703eb57549202c7bf18b974afb3` and successful post-merge CI. The
-first managed-onboarding preparation is published for review in
-[Central #599](https://github.com/agent-teams-ai/.github/pull/599). It retains the
+first managed-onboarding preparation is merged through
+[Central #599](https://github.com/agent-teams-ai/.github/pull/599), at
+`72c6c76b3c6ba5fa0aeddb0081464c3c6c0b5548`. It retains the
 observed inventory credential failure and the remaining native qualification
 steps. Before accepting a renamed managed snapshot, the existing copy/rename
 route must exclude original bound inputs/state/evidence and initialize the
 copy's own portable Docs configuration through native Plan/Apply. The current
 portable-source result does not qualify that later managed-source journey.
 
-The template flag is now confirmed enabled. Continue the existing release/adoption
-and hosted setup steps above: identity administration and required-check
+The template flag is now confirmed enabled. Continue the remaining hosted setup
+steps above: identity administration and required-check
 enforcement still need their owning setup and provider readback; a complete
 Central census and new managed Cohort qualification remain prerequisites for first
 admission. No copied receipt, preparation input or green source check substitutes
@@ -229,8 +232,57 @@ paths. The [qualification record](BOOTSTRAP.md#qualification-record) binds the
 complete native gate and independent renamed consumers to that exact source;
 later source changes require their own checks.
 
-The identity caller retains its qualified implementation pin. Its existing
-owner-admin dry-run/expected-head Apply, first later PR result and remote rule
+The identity caller retains its qualified implementation pin and passed on
+final PR #4 head `738ddb851a7aecc8c6cc2571a41a12402aca8b01` in
+[run 48918302543](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48918302543).
+The provider startup failures are historical. Its existing owner-admin
+dry-run/expected-head Apply, policy configuration readback and remote rule
 observation remain pending. Engineering inspection can only report
 `configured_not_qualified`; it does not create registration, a managed Cohort,
 consumer receipts, a template flag or required-check enforcement.
+
+## Managed-input guard delivery
+
+[PR #4](https://github.com/agent-teams-ai/typescript-foundation-template/pull/4)
+merged at `6b38737eff2e399665a5f7b60ac0938f4c2c866a`. Its separate
+[post-merge CI](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48918508618)
+passed the complete native route on Node 24.22.3 and 26.12.1: 13 runtime tests
+with zero failures or skips, all five Foundation capabilities, all three packed
+consumers, four rejecting controls and a unique renamed consumer in each lane.
+The engineering inspector and CodeQL also passed on that exact main source.
+The guard is qualified; the managed-source transition remains a separate
+unfinished journey described above. Original receipts and the failed scaffold
+fixture keep their original source/artifact bindings.
+
+## Published scaffold correction adoption
+
+Foundation #545 published the corrected pair through the ordinary protected-main
+publisher at `c7253c803529f57aef94c259cdbcaefd75fe1b79`. This source selects
+Foundation 4.3.3 / FMS 0.4.16 with unchanged Stack 0.6.0. Native lock generation,
+strict frozen online/offline installation, physical peer/compiler inspection and
+all public archive-member byte comparisons passed. The final minimum-age
+exceptions contain only the selected new pair; the previous exact exceptions
+were retained solely while pnpm validated and replaced the old native lock.
+
+The [new historical proof](plans/public-foundation-4.3.3/qualification.json) records
+three actual public Plan/review/Apply journeys in a disposable consumer with its
+own project identity. Every receipt is `applied` / `committed`, binds its reviewed
+Plan digest, contains three applied operations and has empty diagnostics. Earlier
+terminal evidence remained unchanged across all three invocations. The original
+ten native Plan/receipt files and the earlier failed fixture are preserved.
+
+The completed local `pnpm check` passed 13 runtime tests, all five Foundation
+capabilities, three independent packed consumers, four rejecting source controls
+and a distinct renamed project with its full native source/installed-consumer
+route. This establishes the template's published tool graph and declared portable
+example on Linux / Node 26.12.1. It does not qualify another repository or product
+profile. The [bootstrap record](BOOTSTRAP.md#published-scaffold-correction-and-current-native-baseline)
+binds the artifacts, commands, limits and preservation evidence.
+
+Central #600 separately installed the reviewed tuple at protected main
+`3be67a0523e4217999a052e8842393785f8e3300`; both post-main native lanes passed.
+The existing engineering caller was rendered by its unchanged native owner at
+that actual qualified revision. The identity caller remains at its retained
+trusted implementation. The final source's hosted Node 24/26 and engineering
+checks, first managed cohort/census/admission, managed-copy transition and actual
+remote administration/enforcement remain separate completion steps.

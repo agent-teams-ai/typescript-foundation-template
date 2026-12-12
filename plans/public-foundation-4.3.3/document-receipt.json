@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "protocolVersion": 1,
+  "planDigest": "sha256:ceb01c5200eaa33e504df15d49dfac5dcfdca4f2264543f2719e4fc1fe107ea3",
+  "adapter": {
+    "id": "foundation.filesystem/v1",
+    "contractVersion": 1
+  },
+  "outcome": "applied",
+  "commit": {
+    "state": "committed",
+    "atomicity": "journaled-recoverable"
+  },
+  "operations": [
+    {
+      "operationId": "materialize/packages/document/package.json",
+      "path": "packages/document/package.json",
+      "outcome": "applied",
+      "resultDigest": "sha256:a8cfafc8abfc643d7e3d18ec586250cc9874cb37bab734fee64b9c1d2d6c1cb3"
+    },
+    {
+      "operationId": "materialize/packages/document/src/index.ts",
+      "path": "packages/document/src/index.ts",
+      "outcome": "applied",
+      "resultDigest": "sha256:8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "operationId": "materialize/packages/document/tsconfig.json",
+      "path": "packages/document/tsconfig.json",
+      "outcome": "applied",
+      "resultDigest": "sha256:6575cc639907728c96af9381e3c99ae2328db1ca3b2228f178477dae1d24abab"
+    }
+  ],
+  "diagnostics": [],
+  "receiptDigest": "sha256:d280517fa4906165ee2078c261e97bbfe2efceb002d870134708fcc13ce8af6f"
+}

@@ -32,11 +32,11 @@ or remote enforcement.
 | --- | --- | --- |
 | Repository creation | Read the actual numeric repository ID, full name, organization ownership, default branch, visibility, template flag and first source head | Repository created: ID `1493257728`, public, `main`; the [GitHub repository API](https://api.github.com/repos/agent-teams-ai/typescript-foundation-template) reported `is_template: true` on 12 December 2026 |
 | Central inventory | Register a source-bound record with that actual ID through the existing registration owner | Pending; a `pending_classification` supplement does not admit a Docs consumer |
-| Engineering admission | Render `.github/workflows/repository-admission.yml` with `node scripts/check-repository-admission.ts render QUALIFIED_PROTECTED_MAIN_SHA`; run the Central inert inspector against this source | Canonical caller is installed on `main` at Central `28c6ba8a15cb0703eb57549202c7bf18b974afb3`; [post-merge inspection 48909190494](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48909190494) passed for `bc9feab857e1f03baff316695ae4f3010920080e` as `configured_not_qualified`, with zero issues and 28 inspected paths. The later scaffold-patch tuple remains separate |
-| Commit identity | Render `.github/workflows/commit-author-identity.yml` through the existing identity onboarding command at `77a0f46cbfc7688cbabbe12ee819e50ba6f64234`; complete the separate [public repository event policy prerequisite](#public-repository-identity-event-policy) | Canonical caller is installed on `main` at the retained trusted implementation; PR #4 exposed a provider event-policy startup rejection. Administrator configuration/readback, successful identity execution and enforcement evidence remain pending |
+| Engineering admission | Render `.github/workflows/repository-admission.yml` with `node scripts/check-repository-admission.ts render QUALIFIED_PROTECTED_MAIN_SHA`; run the Central inert inspector against this source | This source adopts the canonical caller rendered from qualified protected Central main `3be67a0523e4217999a052e8842393785f8e3300`, which admits the published tool tuple. The earlier [inspection 48918508825](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48918508825) passed on main `6b38737eff2e399665a5f7b60ac0938f4c2c866a`; the updated source requires its own hosted inspection. Structural success remains `configured_not_qualified` |
+| Commit identity | Render `.github/workflows/commit-author-identity.yml` through the existing identity onboarding command at `77a0f46cbfc7688cbabbe12ee819e50ba6f64234`; complete the separate [public repository event policy prerequisite](#public-repository-identity-event-policy) | The retained canonical implementation executed successfully for PR #4 head `738ddb851a7aecc8c6cc2571a41a12402aca8b01` in [run 48918302543](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48918302543); the exact-head `commit-author-identity` status passed through App `15368`. Administrative policy readback and required-check enforcement remain separate pending observations |
 | Ordinary Docs registration | Existing Central Docs policy binds the real ID/name, active organization ownership, `docs_role: consumer`, `protocol_required: true`, admitted status and profile `docs.config.yaml` | Pending first repository admission; no copied managed record or invented receipt |
 | Ordinary Docs caller | Render `.github/workflows/docs-protocol.yml` with `node scripts/verify-docs-consumer-gate.mjs render-portable-caller RESULTING_PROTECTED_MAIN_SHA` | Controller successor delivered; this repository still needs its first managed admission before ordinary caller installation |
-| Native CI | Unconditional Ubuntu jobs execute the complete `pnpm check` on the two configured Node versions | Both lanes passed after merge at `bc9feab857e1f03baff316695ae4f3010920080e` in [run 48909190113](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48909190113); see the [qualification record](#qualification-record) |
+| Native CI | Unconditional Ubuntu jobs execute the complete `pnpm check` on the two configured Node versions | Both lanes passed after PR #4 merged at `6b38737eff2e399665a5f7b60ac0938f4c2c866a` in [run 48918508618](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48918508618); see the [qualification record](#qualification-record) |
 | Required checks and repository settings | Observe real check contexts and their integration IDs, apply the owning additive rules, and read back enforcement and Actions PR creation/approval settings | Pending owner administration and independent readback |
 
 The exact identity renderer is:
@@ -61,13 +61,18 @@ qualification and semantic jobs must succeed; the final required context remains
 
 Central [tuple admission PR #594](https://github.com/agent-teams-ai/.github/pull/594)
 and [producer contract successor PR #598](https://github.com/agent-teams-ai/.github/pull/598)
-were delivered in that order. Their resulting protected main is
+were delivered in that order. Their resulting protected main was
 `28c6ba8a15cb0703eb57549202c7bf18b974afb3`, with successful post-merge CI.
-They do not admit this new repository identity. A future released scaffold fix
-also needs its own reviewed exact engineering tuple; the current cohort admission
-does not automatically accept a later Foundation version. Render final callers
-from the actual delivered protected-main source, never an unmerged branch or a
-workflow's older defining revision.
+They did not admit this new repository identity. The later
+[Central #600](https://github.com/agent-teams-ai/.github/pull/600) installed the
+reviewed public Foundation/FMS patch tuple at protected main
+`3be67a0523e4217999a052e8842393785f8e3300`. Both its
+[main CI](https://github.com/agent-teams-ai/.github/actions/runs/48927718821) and
+[Node 24 compatibility](https://github.com/agent-teams-ai/.github/actions/runs/48927718829)
+passed before this source's existing engineering caller was rendered with the
+native owner at that exact revision. Later package versions still require their
+own reviewed tuple. Render callers from the actual qualified protected main;
+the defining-source revision is a separate coordinate.
 
 After actual runs, read back the native Node contexts,
 `admission / repository-admission`, the identity status and the Docs context.
@@ -101,11 +106,12 @@ issues and 28 inspected paths. The separate complete native consumer CI passed
 on that same source. These are source-configuration and consumer-check results;
 the inert inspector never executes consumer code or grants Docs admission.
 
-The identity caller is now on the real default branch. Its remaining owner
-administration uses the current Central owner's existing dry-run and then its
-reviewed, expected-head Apply. The separate
+The identity caller is on the real default branch and has passed on an actual
+later PR. Its remaining owner administration uses the current Central owner's
+existing dry-run and then its reviewed, expected-head Apply. The separate
 [public repository event policy](#public-repository-identity-event-policy) below
-is also required; this CLI does not read or configure Actions event policies:
+applies to each new public copy; this CLI does not read or configure Actions
+event policies:
 
 ```sh
 node scripts/onboard-commit-author-identity.mjs --repo agent-teams-ai/typescript-foundation-template
@@ -130,6 +136,15 @@ default public-repository policy restricts `pull_request_target` and requires an
 Actions policy. The canonical verifier did not execute; this is not a successful
 identity result or a failure inside its implementation.
 
+Later real events resolved the execution prerequisite for this template. The
+canonical job passed for final PR #4 head
+`738ddb851a7aecc8c6cc2571a41a12402aca8b01`, including
+[run 48918302543](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48918302543).
+The resulting exact-head status `61384136075` was successful through GitHub
+Actions App `15368`. The original startup failures remain historical evidence;
+they are no longer an execution blocker. This observed execution does not expose
+the private policy configuration or establish required-check enforcement.
+
 Follow Central's [public repository identity event policy route](https://github.com/agent-teams-ai/.github/blob/main/docs/repository-admission.md#public-repository-identity-event-policy)
 for this repository and every new public template copy. An authorized repository
 administrator uses **Settings → Actions → Policies** or GitHub's documented
@@ -145,8 +160,10 @@ Read back the actual policy and effective allowance before one legitimate retry
 or real PR event. Inspect the resulting identity job and the canonical status on
 the exact PR head separately from the existing owner ruleset/configuration audit.
 Saving a policy does not prove live identity qualification or enforcement.
-Until administrator configuration is observed, this prerequisite remains pending;
-rerunning unchanged input cannot resolve the provider rejection. See GitHub's
+For this template, actual identity execution is verified; administrative policy
+readback and required-check enforcement are still pending. A new public copy must
+complete its own event-policy route. Repeated runs alone cannot configure a
+rejected event policy. See GitHub's
 [default policy](https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target#default-policy-for-pull_request_target),
 [UI route](https://docs.github.com/en/actions/how-tos/administer/control-workflow-execution)
 and [REST API](https://docs.github.com/en/rest/actions/policies?apiVersion=2026-03-10).
@@ -257,6 +274,13 @@ updates current guidance. Historical plans, receipts, failures and immutable
 evidence retain their original identities. A release or moving `latest` tag alone
 does not qualify the new cohort, and a copied project chooses its own adoption.
 
+For recently published tools, pnpm validates the existing lock before resolving
+the replacement. Retain its previously reviewed, version-specific
+`minimumReleaseAgeExclude` entries while adding the newly reviewed exact versions
+and generating the native lock. Remove obsolete entries before replaying the
+final frozen online and offline installations. The final workspace keeps only
+the selected current exceptions.
+
 Routine updates use the inherited Central Renovate preset. Dependabot remains
 the security-update owner. The Central preset intentionally reserves managed
 Docs/Foundation cohort proposals for their qualification route; do not claim
@@ -271,7 +295,7 @@ known incoming owner links when moving this maintained guide.
 
 ## Qualification record
 
-The complete local `pnpm check` passed on Linux with Node 26.12.1 and pnpm 11.28.10
+The initial local `pnpm check` passed on Linux with Node 26.12.1 and pnpm 11.28.10
 after native strict installation and frozen-lock validation. It included build,
 strict typing, full syntax/typed lint, FMS, Docs, all five declared Foundation
 engineering capabilities, 12 runtime tests with no skips, three separate packed
@@ -305,10 +329,24 @@ The repository API separately confirmed `is_template: true` on 12 December 2026
 at 01:23:13 UTC, for repository ID `1493257728`, public visibility and default
 branch `main`. This enables template creation; it does not complete registration,
 managed Docs qualification or remote enforcement. The installed identity caller
-still needs the [event policy prerequisite](#public-repository-identity-event-policy),
-a successful actual PR result and its owner administration/readback.
+subsequently passed on PR #4 as recorded in the
+[event policy section](#public-repository-identity-event-policy); its owner
+administration/readback and required-check enforcement remain separate.
 
-The initial scaffold failure is retained for upstream repair. Native recovery
+[PR #4](https://github.com/agent-teams-ai/typescript-foundation-template/pull/4)
+merged the managed-input rename guard at
+`6b38737eff2e399665a5f7b60ac0938f4c2c866a`. The completed
+[post-merge CI 48918508618](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48918508618)
+passed on both Node 24.22.3 and 26.12.1: 13 runtime tests without failures or
+skips, five Foundation capabilities, three independently installed packed
+consumers, four rejecting controls and a distinct renamed project in each lane.
+The [engineering inspector](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48918508825)
+and [CodeQL](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48918507770)
+also passed on that exact main source. Those runs qualified the portable example
+and its rejecting managed-input guard. They did not qualify a managed source copy
+or the then-unpublished scaffold correction.
+
+The initial scaffold failure is retained as original failure evidence. Native recovery
 has not been bypassed. Completed private retirement evidence remains on disk and
 is ignored by Git. The native Foundation reader removes only verified canonical
 hardlink duplicates from production census; an unknown source in those directories
@@ -323,20 +361,76 @@ with their exact digests. Saved `plans/` outputs are historical evidence of thes
 creation operations. They do not prove the final handwritten source or a released
 Foundation artifact. The failed earlier consumer remains separate and unchanged.
 
-The source candidate corrects terminal-evidence names that otherwise collide
+The original source candidate corrected terminal-evidence names that otherwise collide
 across fresh CLI invocations reusing a process ID. The upstream regression proves
 old-runtime failure and new-runtime success with preserved completed evidence.
-The template must adopt the actual published Foundation correction and associated
-FMS patch, regenerate its native lock, and repeat fresh native scaffold Plan/Apply
-and a clean frozen full qualification before declaring the published starter
-fully qualified. The source candidate is already public; the corrections' next version
-numbers are not yet published. The local result above uses the currently pinned
-released checker cohort; the local and hosted results do not establish the pending patched artifacts,
-hosted admission or remote required-check enforcement.
+The new public qualification below uses the released correction and its associated
+FMS patch. Earlier source-candidate receipts retain their original compiler and
+authority identities. Neither those receipts nor the new public proof establishes
+hosted managed admission or remote required-check enforcement.
+
+### Published scaffold correction and current native baseline
+
+[Foundation release #545](https://github.com/agent-teams-ai/engineering-foundation/pull/545)
+merged at `c7253c803529f57aef94c259cdbcaefd75fe1b79`. Its ordinary
+[publisher 48923000124](https://github.com/agent-teams-ai/engineering-foundation/actions/runs/48923000124/attempts/1)
+released Foundation **4.3.3** and FMS **0.4.16**. Native signature verification,
+registry reconciliation, exact archive digests, signed provenance and stable
+release tags agreed with that protected-main source. This template retains
+Stack **0.6.0**, updates its native lock and selects only the two new exact
+minimum-age exceptions.
+
+The [new public bootstrap record](plans/public-foundation-4.3.3/qualification.json)
+contains the exact artifact identities and links to six fresh native Plan/receipt
+files. A new Git-backed consumer used its own project ID and the template's
+actual intents, catalog, owner document and library-boundary recipe. The native
+package graph contained the same 264 package entries and snapshots as the adopted
+template. Both native installations and their frozen offline replays passed.
+All 2,992 Foundation files and 84 FMS files matched the downloaded public archives
+in both installed consumers. FMS resolved the same physical Foundation package;
+the effective root, Foundation and Stack compilers were TypeScript 7.0.2.
+
+All three new Plans reported compiler 4.3.3 and empty diagnostics. Each Plan was
+reviewed against current authority digests and three absent target files before
+its Apply. Every receipt reported `applied`, commit state `committed`, the exact
+reviewed `planDigest`, three applied operations and empty diagnostics. The three
+journeys retained 60 native terminal files; earlier bytes and inode identities
+survived each subsequent Apply. Previously completed journal snapshots, terminal
+evidence and original receipts remained unchanged. The native owner performed
+the new transaction writes. The ten original `plans/` files remain unchanged.
+
+Capture JSON through `pnpm --silent exec agent-teams-foundation ... --json`.
+After a scaffold creates another workspace package, pnpm can perform its native
+workspace refresh before running the command. Its normal status output otherwise
+precedes the CLI JSON. The original mixed stdout from the second Plan was retained;
+a fresh silent invocation produced the identical native Plan object, which was
+then reviewed and applied. Native outputs were not repaired by text editing.
+
+The adopted template separately passed its complete `pnpm check` on Linux with
+Node 26.12.1 and pnpm 11.28.10: strict build/typecheck, Stack/FMS/topology, coverage,
+typed lint and Docs; all 13 runtime tests without failures or skips; all five
+Foundation capabilities; native development-only and registry checks; three
+independent packed consumers; four rejecting controls; and a fresh renamed
+consumer `qualification-995e376a-94ad-4619-afcc-e4465033964a` with its own scope,
+native lock, frozen installation, full source checks and installed consumers.
+The source inputs and native lock remained unchanged throughout that run.
+
+This local result binds the executed code, policies and public package graph.
+The current readiness text, new historical output files and final canonical
+caller were added afterwards; the final source still requires its configured
+hosted Node 24/26 checks and engineering inspection. The generated empty boundaries
+establish native bootstrap behavior; the complete handwritten feature is covered
+by the separate full template route. Managed onboarding, managed-source copying
+and remote administration/enforcement remain separate unfinished work.
 
 The reciprocal maintenance navigation is introduced by
 [Central PR #599](https://github.com/agent-teams-ai/.github/pull/599) and
 [Foundation PR #544](https://github.com/agent-teams-ai/engineering-foundation/pull/544).
-Their new default-branch pages and anchors remain pending until those changes are
-delivered. Current-guide links then stay on the owning default branch; this
-preparation record retains the immutable PR navigation and qualification limits.
+Both changes are merged: Central at
+`72c6c76b3c6ba5fa0aeddb0081464c3c6c0b5548` and Foundation at
+`ff24f5dfc9f49e27117a4b3a6368a1c8e6fec972`. Their maintained default-branch
+pages and anchors are available. Foundation
+[release PR #545](https://github.com/agent-teams-ai/engineering-foundation/pull/545)
+delivered the published correction adopted and qualified above. Current-guide
+links stay on the owning default branch; historical evidence retains its original
+revision.

@@ -1,0 +1,187 @@
+{
+  "record_type": "Executed public template bootstrap qualification; historical evidence, not operational configuration or repository admission",
+  "observed_utc": "2026-12-12T03:59:25.386318+00:00",
+  "template_source_base": "6b38737eff2e399665a5f7b60ac0938f4c2c866a",
+  "producer_source": "c7253c803529f57aef94c259cdbcaefd75fe1b79",
+  "producer_run": "https://github.com/agent-teams-ai/engineering-foundation/actions/runs/48923000124/attempts/1",
+  "public_artifacts": [
+    {
+      "name": "@agent-teams/engineering-foundation",
+      "version": "4.3.3",
+      "integrity": "sha512-ZA5kMmw6ZrZqpb1Twe6fsO1fMKdlQKq4x3en/+SK5KCej/ZXDGVuZGETuS/IyvxWTOvJAunV/ECiCdkMsH8izg==",
+      "tarball": "https://registry.npmjs.org/@agent-teams/engineering-foundation/-/engineering-foundation-4.3.3.tgz"
+    },
+    {
+      "name": "@agent-teams/feature-module-standard",
+      "version": "0.4.16",
+      "integrity": "sha512-Q1uOd8by4AqOAmNtUfx/5B/3d4whluSVyjeoLEnPvRS4Mj8ijugEX26eNH5Bv8ofQNT8EXYWOzAttTMtiiOv0Q==",
+      "tarball": "https://registry.npmjs.org/@agent-teams/feature-module-standard/-/feature-module-standard-0.4.16.tgz"
+    }
+  ],
+  "unchanged_stack_version": "0.6.0",
+  "runtime": {
+    "node": "26.12.1",
+    "pnpm": "11.28.10",
+    "os": "Linux"
+  },
+  "fixture": {
+    "project_id": "template-public-bootstrap-d5465aad-68aa-4400-a9ea-b76d126b6812",
+    "seed_commit": "39a9cef69e1fc7864938f74a2e508d3a2d96b716",
+    "seed_commit_is_local_evidence_only": true,
+    "seeded_template_inputs": [
+      {
+        "path": "intents/create-contracts.yaml",
+        "source_sha256": "939262f1a0a2e4ebf6a3640f0a521ca207608b0e03976a5b4080ae18171bfb3e",
+        "fixture_sha256": "939262f1a0a2e4ebf6a3640f0a521ca207608b0e03976a5b4080ae18171bfb3e",
+        "identity_only_change": false
+      },
+      {
+        "path": "intents/create-document.yaml",
+        "source_sha256": "f87a031b2ce36ba5b5054e86447b8e7a44cd773d82f2bf3160bda1e4934b9613",
+        "fixture_sha256": "f87a031b2ce36ba5b5054e86447b8e7a44cd773d82f2bf3160bda1e4934b9613",
+        "identity_only_change": false
+      },
+      {
+        "path": "intents/create-document-gm.yaml",
+        "source_sha256": "83624a810d1f7b990943afabe8f4f8abb14cb4ee3473c1bf97523619bd6087ef",
+        "fixture_sha256": "83624a810d1f7b990943afabe8f4f8abb14cb4ee3473c1bf97523619bd6087ef",
+        "identity_only_change": false
+      },
+      {
+        "path": "architecture/foundation/scaffolding.yaml",
+        "source_sha256": "4372a340399084f8430d5de60f6cf5f816d6fdfda88d88a7b59bcea6a3fb488d",
+        "fixture_sha256": "b29c6ede7dd8527ecdaef424499c6031bedc7fc7037424d3d423f452389d7db1",
+        "identity_only_change": true
+      },
+      {
+        "path": "architecture/package-catalog.yaml",
+        "source_sha256": "11f2ae2f281be225d5d39e53551dbbeb8097b1440c7b953039f32548e7359037",
+        "fixture_sha256": "11f2ae2f281be225d5d39e53551dbbeb8097b1440c7b953039f32548e7359037",
+        "identity_only_change": false
+      },
+      {
+        "path": "docs/owners/starter.md",
+        "source_sha256": "f6efa0a37c9d7856ce11ebb2dbf383e8a9e2eb0f7d06d8250c3fee12a9e406de",
+        "fixture_sha256": "f6efa0a37c9d7856ce11ebb2dbf383e8a9e2eb0f7d06d8250c3fee12a9e406de",
+        "identity_only_change": false
+      },
+      {
+        "path": "tsconfig.base.json",
+        "source_sha256": "277db583aa1c64ea9edd1b1d3fb4a3f08d39896dbb1d74ef38d5de253a7ed8ff",
+        "fixture_sha256": "277db583aa1c64ea9edd1b1d3fb4a3f08d39896dbb1d74ef38d5de253a7ed8ff",
+        "identity_only_change": false
+      }
+    ],
+    "initial_targets_absent": true,
+    "native_registry_mode_before_after": "REGISTRY",
+    "installed_public_archive_member_checks": {
+      "Foundation": 2992,
+      "FMS": 84,
+      "all_bytes_equal": true
+    }
+  },
+  "native_lock": {
+    "before_first_scaffold_sha256": "61612358a3de82fc861725d6790b609091349861fb3b748d0bcb2dddc8110b94",
+    "after_all_scaffolds_sha256": "f12df3695ccfd943144e3ca5dac1a69b1d0937c0e21759ab1188fa6fb553bf87",
+    "external_package_entries": 264,
+    "packages_and_snapshots_identical_to_adopted_template": true,
+    "frozen_online_offline_before_scaffolding": "PASS",
+    "frozen_offline_after_native_workspace_refresh": "PASS",
+    "new_workspace_importers": [
+      "packages/document-contracts",
+      "packages/document",
+      "packages/document-gm"
+    ]
+  },
+  "journeys": [
+    {
+      "target": "starter.document-contracts",
+      "plan": "contracts.json",
+      "plan_sha256": "430ca091e70e2bdb2512a30c61375137bf976829f78236a5287f5a48ae54caca",
+      "planDigest": "sha256:cd5ecf4b5aa66cd336d26680aa9d8ce1eb4ddc2d255837205b174768ee40e502",
+      "reviewed_before_apply_utc": "2026-12-12T03:43:57.482326+00:00",
+      "readSet_and_absent_target_preconditions_verified": true,
+      "receipt": "contracts-receipt.json",
+      "receipt_sha256": "8c59cdc8ff452620c94ca6230f208a8d9b69c397afb1b5458c9c6e91c42a8472",
+      "receiptDigest": "sha256:8cb9ffb6982f26c62e618cd2371052c891cecd4204061b670372b70b472387e1",
+      "outcome": "applied",
+      "commit": "committed",
+      "operations_applied": 3,
+      "diagnostics": [],
+      "native_terminal_files_after": 20,
+      "previous_terminal_files_preserved": 0
+    },
+    {
+      "target": "starter.document",
+      "plan": "document-native.json",
+      "plan_sha256": "1ca48c5febc506d2350df54e00f3e6bc35fe7e49af2aee7744cd95032b1f13d1",
+      "planDigest": "sha256:ceb01c5200eaa33e504df15d49dfac5dcfdca4f2264543f2719e4fc1fe107ea3",
+      "reviewed_before_apply_utc": "2026-12-12T03:48:55.338339+00:00",
+      "readSet_and_absent_target_preconditions_verified": true,
+      "receipt": "document-receipt.json",
+      "receipt_sha256": "f7ddd5917231aa7c3e33592881becaac9b233cfb3d5a078e94616780a3469ff4",
+      "receiptDigest": "sha256:d280517fa4906165ee2078c261e97bbfe2efceb002d870134708fcc13ce8af6f",
+      "outcome": "applied",
+      "commit": "committed",
+      "operations_applied": 3,
+      "diagnostics": [],
+      "native_terminal_files_after": 40,
+      "previous_terminal_files_preserved": 20
+    },
+    {
+      "target": "starter.document-gm",
+      "plan": "document-gm.json",
+      "plan_sha256": "db7bddf2a36d3bb44e1ef68c3c10269da9276a3456f11edc92dc99c211a8a45d",
+      "planDigest": "sha256:74ecb3c833c406bd69057466cef4bbd818376d0ea1e350343b67d3f3c3f45db0",
+      "reviewed_before_apply_utc": "2026-12-12T03:53:50.838710+00:00",
+      "readSet_and_absent_target_preconditions_verified": true,
+      "receipt": "document-gm-receipt.json",
+      "receipt_sha256": "ede9280c2cb2827ac271b394c59e56810539ad8bcad6e2d0040cbb0a7ac5c364",
+      "receiptDigest": "sha256:e2c35e37b33e3887c36b1ba63e2daae82ed77c6c9dd73ee4b15281731c4e3152",
+      "outcome": "applied",
+      "commit": "committed",
+      "operations_applied": 3,
+      "diagnostics": [],
+      "native_terminal_files_after": 60,
+      "previous_terminal_files_preserved": 40
+    }
+  ],
+  "retained_native_evidence": {
+    "terminal_files": 60,
+    "completed_scaffold_evidence_files": 48,
+    "observed_retired_filename_pid_components": [
+      "17"
+    ],
+    "earlier_file_bytes_and_inodes_preserved_through_later_applies": true,
+    "previously_completed_evidence_rewritten_or_deleted": false,
+    "manual_native_journal_mutations": false
+  },
+  "capture_note": "The second pnpm exec Plan capture included native pnpm workspace-refresh status before JSON. Its original stdout remains preserved separately. A fresh pnpm --silent exec invocation emitted the identical native Plan object to document-native.json. Apply consumed that exact saved Plan; no receipt or journal was edited. Use --silent for machine-readable CLI capture through pnpm.",
+  "current_template_native_check": {
+    "command": "pnpm check",
+    "source_base": "6b38737eff2e399665a5f7b60ac0938f4c2c866a",
+    "tracked_input_snapshot_sha256": "0eb3d6290bd727e09c53dbc0def1c84492366a44bfd4ec2b6b164dc1605ce554",
+    "native_log_sha256": "76fd672341f2ce989998d885ebb21f131fb9f70a1a16abf5116b0692ae434311",
+    "exit_code": 0,
+    "lock_sha256": "5988e056ba59a4d808685551a9ef4d84c88791f5ea612e337311744c4537df0c",
+    "runtime_tests": {
+      "tests": 13,
+      "pass": 13,
+      "fail": 0,
+      "skipped": 0,
+      "cancelled": 0
+    },
+    "foundation_capabilities_passed": 5,
+    "independent_packed_consumers": 3,
+    "rejecting_source_controls": 4,
+    "renamed_project": "qualification-995e376a-94ad-4619-afcc-e4465033964a",
+    "renamed_scope": "@qualification-995e376a-94ad-4619-afcc-e4465033964a/",
+    "final_readiness_docs_and_canonical_caller_added_after_this_local_run": true
+  },
+  "limits": [
+    "These are new native receipts for one disposable copy-owned bootstrap; do not replay them in another repository.",
+    "The materialized empty boundaries establish native scaffold behavior. The complete handwritten example has the separate native check recorded above.",
+    "Managed Docs cohort/census/admission, source-copy qualification, remote settings/enforcement and additional product/runtime profiles remain separate gates.",
+    "The final published source must pass its configured hosted Node24/26 checks."
+  ]
+}
