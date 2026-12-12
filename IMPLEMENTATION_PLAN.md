@@ -180,6 +180,30 @@ Central census and new managed Cohort qualification remain prerequisites for fir
 admission. No copied receipt, preparation input or green source check substitutes
 for those results.
 
+## Managed identity boundary for renamed consumers
+
+The existing [rename gate](scripts/renamed-consumer.ts) now refuses a source with
+`architecture/foundation/docs-consumer-integration.json` before creating or
+writing a disposable copy. An occupied path is sufficient, including an invalid
+or partial input. This guard does not parse, rename or remove managed authority.
+Architecture replacement is limited to the repository-owned package catalog,
+scaffolding profile, source dependency policy and dependency declarations; other
+architecture files never enter blanket string replacement.
+
+The maintained [regression](tests/qualification/rename-guard.test.ts) runs the
+actual script through the existing finite process helper with filesystem writes
+disabled. Its opaque input is an intentional rejecting control, not a fabricated
+managed profile or receipt. The ownership refusal must occur before any attempted
+copy or temporary-directory write; original input/control bytes remain unchanged.
+The test failed against the previous script and passed with the guard.
+
+This is an intermediate protection. The managed-onboarding increment must still
+produce a real managed source snapshot, exclude its repository-bound inputs and
+evidence from the consumer, and initialize the copy's own portable Docs authority
+through native preview and digest-bound Apply. Only that actual snapshot and its
+rejecting control can qualify replacing the guard. The existing portable rename
+result does not establish managed-source copying or central admission.
+
 ## Independent caller setup
 
 [PR #3](https://github.com/agent-teams-ai/typescript-foundation-template/pull/3)

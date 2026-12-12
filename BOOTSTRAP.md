@@ -33,7 +33,7 @@ or remote enforcement.
 | Repository creation | Read the actual numeric repository ID, full name, organization ownership, default branch, visibility, template flag and first source head | Repository created: ID `1493257728`, public, `main`; the [GitHub repository API](https://api.github.com/repos/agent-teams-ai/typescript-foundation-template) reported `is_template: true` on 12 December 2026 |
 | Central inventory | Register a source-bound record with that actual ID through the existing registration owner | Pending; a `pending_classification` supplement does not admit a Docs consumer |
 | Engineering admission | Render `.github/workflows/repository-admission.yml` with `node scripts/check-repository-admission.ts render QUALIFIED_PROTECTED_MAIN_SHA`; run the Central inert inspector against this source | Canonical caller is installed on `main` at Central `28c6ba8a15cb0703eb57549202c7bf18b974afb3`; [post-merge inspection 48909190494](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48909190494) passed for `bc9feab857e1f03baff316695ae4f3010920080e` as `configured_not_qualified`, with zero issues and 28 inspected paths. The later scaffold-patch tuple remains separate |
-| Commit identity | Render `.github/workflows/commit-author-identity.yml` through the existing identity onboarding command at `77a0f46cbfc7688cbabbe12ee819e50ba6f64234` | Canonical caller is installed on `main` at the retained trusted `77a0f46cbfc7688cbabbe12ee819e50ba6f64234` implementation; live owner setup/readback and a real later PR execution remain pending |
+| Commit identity | Render `.github/workflows/commit-author-identity.yml` through the existing identity onboarding command at `77a0f46cbfc7688cbabbe12ee819e50ba6f64234`; complete the separate [public repository event policy prerequisite](#public-repository-identity-event-policy) | Canonical caller is installed on `main` at the retained trusted implementation; PR #4 exposed a provider event-policy startup rejection. Administrator configuration/readback, successful identity execution and enforcement evidence remain pending |
 | Ordinary Docs registration | Existing Central Docs policy binds the real ID/name, active organization ownership, `docs_role: consumer`, `protocol_required: true`, admitted status and profile `docs.config.yaml` | Pending first repository admission; no copied managed record or invented receipt |
 | Ordinary Docs caller | Render `.github/workflows/docs-protocol.yml` with `node scripts/verify-docs-consumer-gate.mjs render-portable-caller RESULTING_PROTECTED_MAIN_SHA` | Controller successor delivered; this repository still needs its first managed admission before ordinary caller installation |
 | Native CI | Unconditional Ubuntu jobs execute the complete `pnpm check` on the two configured Node versions | Both lanes passed after merge at `bc9feab857e1f03baff316695ae4f3010920080e` in [run 48909190113](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48909190113); see the [qualification record](#qualification-record) |
@@ -103,7 +103,9 @@ the inert inspector never executes consumer code or grants Docs admission.
 
 The identity caller is now on the real default branch. Its remaining owner
 administration uses the current Central owner's existing dry-run and then its
-reviewed, expected-head Apply:
+reviewed, expected-head Apply. The separate
+[public repository event policy](#public-repository-identity-event-policy) below
+is also required; this CLI does not read or configure Actions event policies:
 
 ```sh
 node scripts/onboard-commit-author-identity.mjs --repo agent-teams-ai/typescript-foundation-template
@@ -116,6 +118,38 @@ placeholder above. Preserve all unrelated rules. Caller installation alone is
 not a protection or live-qualification result; its first bootstrap PR cannot
 prove a `pull_request_target` workflow absent from that PR's default branch.
 Observe a real later PR and the actual required context/app separately.
+
+#### Public repository identity event policy
+
+On 12 December 2026, [PR #4](https://github.com/agent-teams-ai/typescript-foundation-template/pull/4)
+at `2591b5acf19ea5d3b19de38aa5a11cbbcf350022` produced identity runs
+[48912935207](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48912935207)
+and [48912954605](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48912954605)
+with `startup_failure` and no jobs. Both provider annotations say that GitHub's
+default public-repository policy restricts `pull_request_target` and requires an
+Actions policy. The canonical verifier did not execute; this is not a successful
+identity result or a failure inside its implementation.
+
+Follow Central's [public repository identity event policy route](https://github.com/agent-teams-ai/.github/blob/main/docs/repository-admission.md#public-repository-identity-event-policy)
+for this repository and every new public template copy. An authorized repository
+administrator uses **Settings → Actions → Policies** or GitHub's documented
+repository Actions policies API. First enumerate all existing and inherited
+policies and read their applicable details. Allow `pull_request_target` only for
+the exact installed `.github/workflows/commit-author-identity.yml`; preserve all
+other policy rules, actor constraints, checks and permissions. This exception
+applies to the reviewed immutable metadata verifier, which does not check out or
+execute PR-head code. Keep its canonical trigger and pin. Do not apply a wildcard
+or blanket allowance or replace an existing multi-rule policy with a create body.
+
+Read back the actual policy and effective allowance before one legitimate retry
+or real PR event. Inspect the resulting identity job and the canonical status on
+the exact PR head separately from the existing owner ruleset/configuration audit.
+Saving a policy does not prove live identity qualification or enforcement.
+Until administrator configuration is observed, this prerequisite remains pending;
+rerunning unchanged input cannot resolve the provider rejection. See GitHub's
+[default policy](https://docs.github.com/en/actions/reference/security/securely-using-pull_request_target#default-policy-for-pull_request_target),
+[UI route](https://docs.github.com/en/actions/how-tos/administer/control-workflow-execution)
+and [REST API](https://docs.github.com/en/rest/actions/policies?apiVersion=2026-03-10).
 
 ### First Docs admission
 
@@ -271,7 +305,8 @@ The repository API separately confirmed `is_template: true` on 12 December 2026
 at 01:23:13 UTC, for repository ID `1493257728`, public visibility and default
 branch `main`. This enables template creation; it does not complete registration,
 managed Docs qualification or remote enforcement. The installed identity caller
-still needs an actual subsequent PR result and its owner administration/readback.
+still needs the [event policy prerequisite](#public-repository-identity-event-policy),
+a successful actual PR result and its owner administration/readback.
 
 The initial scaffold failure is retained for upstream repair. Native recovery
 has not been bypassed. Completed private retirement evidence remains on disk and
