@@ -5,13 +5,13 @@ replaceable storage adapters, actual Get Modular composition and the shared Agen
 Teams engineering tools. Every npm package is private. A copied project selects
 its own product scope, owners and runtime profiles.
 
-**Preparation status:** the complete local qualification passed on Linux with Node 26.12.1.
-The public repository has been created. GitHub template settings, required checks,
-trusted onboarding and the published Foundation correction are pending. Read the actual
-[qualification record](BOOTSTRAP.md#qualification-record) before treating this as
-a delivered template. Source qualification never establishes hosted CI or a
-production database profile. Both configured Node versions still require their
-actual hosted runs; the current local result is for Node 26 only.
+**Published candidate:** the complete native checks passed on clean hosted runners
+with Node 24.22.3 and 26.12.1, including independently installed packages and a
+renamed project. The [qualification record](BOOTSTRAP.md#qualification-record)
+binds those results to the actual published source. GitHub's template setting,
+trusted onboarding, required-check enforcement, and publication/adoption of the
+Foundation scaffold correction remain pending. The current example qualifies
+its declared static Node profile; additional product profiles need their own evidence.
 The separate [hosted setup route](BOOTSTRAP.md#hosted-setup-and-pending-authority)
 lists required Central registration, trusted caller admission and remote readback.
 
