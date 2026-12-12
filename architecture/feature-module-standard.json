@@ -24,13 +24,7 @@
     ".qualification",
     "packages/document-contracts/dist",
     "packages/document/dist",
-    "packages/document-gm/dist",
-    "packages/document-contracts/.foundation-retired-evidence-",
-    "packages/document-contracts/src/.foundation-retired-evidence-",
-    "packages/document/.foundation-retired-evidence-",
-    "packages/document/src/.foundation-retired-evidence-",
-    "packages/document-gm/.foundation-retired-evidence-",
-    "packages/document-gm/src/.foundation-retired-evidence-"
+    "packages/document-gm/dist"
   ],
   "extensions": [],
   "deviations": [],

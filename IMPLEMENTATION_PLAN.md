@@ -175,3 +175,28 @@ flag and required-check enforcement still need actual provider readback; a
 complete Central census and new managed Cohort qualification remain prerequisites
 for first admission. No copied receipt, preparation input or green source check
 substitutes for those results.
+
+## Independent caller setup
+
+Add the exact existing Central engineering and commit-identity callers before
+managed Docs onboarding. Their source owners are unchanged; the engineering
+workflow's real inert inspector and both full native Node lanes are the
+acceptance checks for this configuration. Both native caller renderers were
+executed with the reviewed Central tooling. The first local and hosted inert
+inspections returned the same three module-source/exclusion issues. That failed
+[hosted run](https://github.com/agent-teams-ai/typescript-foundation-template/actions/runs/48906440472)
+remains historical.
+
+Remove the six blanket private-evidence directory exclusions and regenerate the
+quality topology with the installed FMS projector. The existing published
+Foundation reader recognizes only verified canonical hardlink duplicates;
+unrecognized source remains covered. The same unchanged Central inspector now
+reports `configured_not_qualified`, no issues and 28 inspected paths. Recovery
+evidence and the production-subtree guard remain intact. The final source still
+requires its own hosted inspection and both complete native Node lanes.
+
+The identity caller retains its qualified implementation pin. Its existing
+owner-admin dry-run/expected-head Apply, first later PR result and remote rule
+observation remain pending. Engineering inspection can only report
+`configured_not_qualified`; it does not create registration, a managed Cohort,
+consumer receipts, a template flag or required-check enforcement.
