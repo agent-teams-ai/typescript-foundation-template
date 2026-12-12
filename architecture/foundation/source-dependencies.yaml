@@ -67,7 +67,7 @@ boundaries:
     entrypoints: [scripts/command.ts]
     allow:
       boundaries: []
-      packages: ["@agent-teams/feature-module-standard", node-or-bun]
+      packages: ["@agent-teams/docs-protocol", "@agent-teams/feature-module-standard", node-or-bun]
       builtins: [node:assert/strict, node:crypto, node:fs/promises, node:os, node:path, node:url]
       runtimeReferences: []
   - id: repository.tests
