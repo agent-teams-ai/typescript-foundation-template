@@ -1,4 +1,9 @@
-# TypeScript Foundation template
+# TypeScript backend template
+
+This is the Node/TypeScript **backend and library** profile (formerly
+`typescript-foundation-template`). A browser, React Native and Electron profile
+is planned as a separate `typescript-frontend-template`; shared concerns come from
+owned libraries, not from copying files between the two templates.
 
 A maintained Node/TypeScript starting point with one useful headless feature,
 replaceable storage, Get Modular composition, a live-update preparation adapter,
